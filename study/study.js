@@ -6,14 +6,14 @@
     "water-sort":["Try at least 5 deliberate pours, or finish the first level if that comes first. Select a source tube and then a destination. Count each attempted pour once.",5],
     "gem-match":["Play one full round until the game ends, or stop at 12 minutes of active game time, whichever comes first. Count each attempted swap once. At the end, note the number of moves remaining if shown. Exclude any time away from the game.",1],
     "2048":["Try at least 8 directional slides, or stop at the first win or game-over screen. Count each intentional arrow-key press or swipe once.",8],
-    "retroban":["Try at least 8 deliberate movement steps, or complete the first level if that comes first. Count each intentional step once.",8]
+    "retroban":["Click to start. Before your first move, open the game’s own Help with H or ?, read it, then close it. Try at least 8 deliberate movement steps, or complete the first level if that comes first. Count each intentional step once.",8]
   };
   const questions=[
     ["engagement","How engaging was this version?","Not at all engaging","Extremely engaging"],
     ["functionality","How well did this version function while you played?","Very poorly","Extremely well"],
     ["willingness_to_continue","How willing would you be to keep playing this version?","Not at all willing","Extremely willing"]
   ];
-  const headers=["study_id","participant_id","eligibility_confirmed","game","version","assigned_sequence","assigned_order","actual_sequence","actual_order","status","first_opened_utc","last_opened_utc","open_count","recorded_utc","stop_reason","action_attempts","active_minutes","moves_remaining","engagement","functionality","willingness_to_continue"];
+  const headers=["study_id","participant_id","eligibility_confirmed","game","version","assigned_sequence","assigned_order","actual_sequence","actual_order","status","first_opened_utc","last_opened_utc","open_count","recorded_utc","stop_reason","action_attempts","active_minutes","moves_remaining","help_viewed","engagement","functionality","willingness_to_continue"];
   const study="c161-mini-v1", schedule=window.studySchedules[code];
   const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const now=()=>new Date().toISOString();
@@ -96,7 +96,9 @@
     const g=r.game;
     const question=([id,label,low,high])=>'<fieldset><legend>'+label+'</legend><p class="muted">'+(id==="functionality"?"Think about controls, feedback, and problems you encountered. ":"")+'1 = '+low+' · 10 = '+high+'</p><select name="'+id+'" aria-label="'+label+'" required><option value="">Choose 1–10</option>'+Array.from({length:10},(_,i)=>'<option>'+(i+1)+'</option>').join("")+'</select></fieldset>';
     const reasons=g==="gem-match"?'<option value="natural_end">The round ended</option><option value="active_time_cap">I played for 12 active minutes</option>':'<option value="target_reached">I reached the requested number of actions</option><option value="natural_end">The first level or game ended earlier</option>';
-    return panel('<h2>Record this play</h2><form id="ratings"><label><span>Why did you end this version?</span><select name="stop_reason" required><option value="">Choose one</option>'+reasons+'</select></label><label><span>How many deliberate game actions did you attempt? An estimate is fine.</span><input name="action_attempts" type="number" min="1" step="1" max="9999" required></label>'+(g==="gem-match"?'<label><span>Active minutes spent on this round (estimate)</span><input name="active_minutes" type="number" step="0.1" min="0.1" max="60" required></label><label><span>Moves remaining when you stopped, if displayed</span><input name="moves_remaining" type="number" step="1" min="0" max="9999"></label>':'')+questions.map(question).join("")+failmsg()+'<button>Save ratings and continue</button></form>');
+    const help=g==="retroban"?'<label><span>Did you view the in-game Help before moving?</span><select name="help_viewed" required><option value="">Choose one</option><option value="yes">Yes</option><option value="attempted_unavailable">I tried but the Help was unavailable</option><option value="no">No</option></select></label>':"";
+    const retrospective=g==="2048"&&r.assigned_order===2?["A","B"].map(v=>'<label><span>Thinking back to 2048 version '+v+', did you read the game’s own instructions?</span><select name="help_'+v+'"><option value="unsure">Unsure or prefer not to answer</option><option value="yes">Yes</option><option value="no">No</option></select></label>').join(""):"";
+    return panel('<h2>Record this play</h2><form id="ratings"><label><span>Why did you end this version?</span><select name="stop_reason" required><option value="">Choose one</option>'+reasons+'</select></label><label><span>How many deliberate game actions did you attempt? An estimate is fine.</span><input name="action_attempts" type="number" min="1" step="1" max="9999" required></label>'+(g==="gem-match"?'<label><span>Active minutes spent on this round (estimate)</span><input name="active_minutes" type="number" step="0.1" min="0.1" max="60" required></label><label><span>Moves remaining when you stopped, if displayed</span><input name="moves_remaining" type="number" step="1" min="0" max="9999"></label>':'')+questions.map(question).join("")+help+retrospective+failmsg()+'<button>Save ratings and continue</button></form>');
   }
   function missing(r){
     return panel('<details><summary>Could not complete this play?</summary><p>If the game failed or you chose to stop before the requested play, leave its ratings missing. A partial record is useful.</p><form id="missing"><label><span>Reason</span><select name="reason" required><option value="">Choose one</option><option value="technical_issue">Game or controls did not work</option><option value="accessibility">I could not use this game comfortably</option><option value="stopped_early">I chose to stop this play early</option></select></label><button class="secondary">Leave this version unscored and continue</button></form></details>');
@@ -117,6 +119,8 @@
         for(const k of ["active_minutes","moves_remaining"])if(formdata[k])result[k]=Number(formdata[k]);
         for(const [k] of questions)result[k]=Number(formdata[k]);
         if(!passes(g,result)){warn(g==="gem-match"?"Finish the round or play 12 active minutes. If you stopped earlier, use the unscored option below.":"Complete the requested actions, record an earlier ending, or use the unscored option below.");return;}
+        if(g==="retroban")result.help_viewed=formdata.help_viewed;
+        if(g==="2048"&&r.assigned_order===2)for(const x of state.rows.filter(x=>x.game===g&&x.open_count))x.help_viewed=formdata["help_"+x.version]||"unsure";
         Object.assign(r,result,{status:"rated",recorded_utc:now(),draft:{}});save();render();window.scrollTo(0,0);
       };
     }
