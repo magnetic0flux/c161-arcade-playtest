@@ -1,6 +1,24 @@
 "use strict";
 (() => {
   const app=document.getElementById("study"), code=(new URLSearchParams(location.search).get("p")||"").toUpperCase();
+  const chinese=code==="P04" ? window.playtestZh : null;
+  const message=s=>chinese ? chinese.text(s) : s;
+  if(chinese){
+    document.documentElement.lang="zh-CN";
+    document.title="小游戏试玩";
+    chinese.translate(document.body);
+    // Native browser validation can otherwise be displayed in the device language.
+    app.addEventListener("invalid",ev=>{
+      const control=ev.target;
+      if(control.validity.valueMissing){
+        control.setCustomValidity(control.type==="checkbox"?"请勾选此项后继续。":control.tagName==="SELECT"?"请选择一项。":"请填写此项。");
+      }else if(control.validity.rangeOverflow||control.validity.rangeUnderflow||control.validity.stepMismatch||control.validity.badInput){
+        control.setCustomValidity("请输入符合页面要求的数字。");
+      }
+    },true);
+    app.addEventListener("input",ev=>{if(ev.target.setCustomValidity)ev.target.setCustomValidity("");});
+    app.addEventListener("change",ev=>{if(ev.target.setCustomValidity)ev.target.setCustomValidity("");});
+  }
   const names={"water-sort":"Water Sort","gem-match":"Gem Match","2048":"2048","retroban":"Retroban"};
   const games={
     "water-sort":["Try at least 5 deliberate pours, or finish the first level if that comes first. Select a source tube and then a destination. Count each attempted pour once.",5],
@@ -23,7 +41,7 @@
   const finished=r=>r.status==="rated"||r.status==="missing";
   const empty=()=>({id:study,code,eligible:false,rows:schedule.map(([game,version],i)=>({game,version,assigned_sequence:i+1,assigned_order:i%2+1,status:"pending",open_count:0,draft:{}}))});
   function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{allowStorage=false;}}
-  function warn(s){el("error").textContent=s;}
+  function warn(s){el("error").textContent=message(s);}
   function panel(content){return '<section class="panel">'+content+'</section>';}
   function failmsg(){return '<p id="error" class="alert" role="alert"></p>';}
   function writeFile(name,body,type){
@@ -33,7 +51,8 @@
   function download(){
     const values=r=>({...r,study_id:study,participant_id:code,eligibility_confirmed:state.eligible?"yes":"no"});
     const quote=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
-    const lines=[headers,...state.rows.map(r=>headers.map(k=>values(r)[k]??""))];
+    const columns=chinese ? [...headers,"first_launch_language","last_launch_language","rating_language"] : headers;
+    const lines=[columns,...state.rows.map(r=>columns.map(k=>values(r)[k]??""))];
     writeFile("C161-"+code+"-ratings.csv","\uFEFF"+lines.map(row=>row.map(quote).join(",")).join("\r\n")+"\r\n","text/csv;charset=utf-8");
   }
   function backup(){writeFile("C161-"+code+"-resume.json",JSON.stringify(state,null,2),"application/json");}
@@ -60,6 +79,13 @@
   }
   function hooks(){
     el("csv").onclick=download;el("backup").onclick=backup;
+    if(chinese){
+      const input=el("restore");
+      const pick=document.createElement("button");
+      pick.type="button";pick.className="secondary";pick.textContent="选择进度备份文件";
+      pick.onclick=()=>input.click();
+      input.before(pick);input.hidden=true;
+    }
     el("restore").onchange=async ev=>{
       try{
         const file=ev.target.files[0];if(!file)return;if(file.size>200000)throw Error("Select a playtest progress JSON file.");
@@ -70,7 +96,7 @@
           if(cur.open_count>0&&!finished(cur)&&next.open_count<cur.open_count)throw Error("This backup predates your current game opening.");
         }
         state=restored;save();render();
-      }catch(e){el("restored").textContent=e.message;}
+      }catch(e){el("restored").textContent=chinese&&e instanceof SyntaxError?"文件格式有误，请选用从本页下载的进度备份（JSON）。":message(e.message);}
     };
   }
   function passes(g,r){
@@ -88,7 +114,9 @@
       r.actual_sequence=1+state.rows.filter(x=>x.open_count>0).length;
       r.actual_order=1+state.rows.filter(x=>x.game===r.game&&x.open_count>0).length;
       r.first_opened_utc=now();
+      if(chinese)r.first_launch_language="zh-CN";
     }
+    if(chinese)r.last_launch_language="zh-CN";
     r.last_opened_utc=now();r.open_count++;r.status="started";save();
     setTimeout(render,0);
   }
@@ -105,7 +133,7 @@
   }
   function play(r,i){
     const first=r.status==="pending",g=r.game;
-    const url="games/"+g+"/"+r.version+"/";
+    const url=(chinese?"study/games-zh/":"games/")+g+"/"+r.version+"/";
     app.innerHTML='<p class="muted">Play '+(i+1)+' of 8 · '+(i%2===0?'First':'Second')+' version of this game</p><progress aria-label="Playtests recorded" max="8" value="'+i+'"></progress>'+
       panel('<h1>'+names[g]+' · Version '+r.version+'</h1><p class="callout">'+games[g][0]+'</p><p>After playing, close the game tab and return here to record your own experience.</p><a id="launch" class="button" target="_blank" rel="noopener noreferrer" href="'+url+'">'+(first?"Open game":"Open a fresh game tab")+'</a>'+(first?'':'<p class="muted">If the game is already open, continue in that tab. Opening again starts a fresh play of this version. Report the play you used for your ratings.</p>'))+
       (r.open_count?ratingForm(r):'')+missing(r)+utilities();
@@ -121,6 +149,7 @@
         if(!passes(g,result)){warn(g==="gem-match"?"Finish the round or play 12 active minutes. If you stopped earlier, use the unscored option below.":"Complete the requested actions, record an earlier ending, or use the unscored option below.");return;}
         if(g==="retroban")result.help_viewed=formdata.help_viewed;
         if(g==="2048"&&r.assigned_order===2)for(const x of state.rows.filter(x=>x.game===g&&x.open_count))x.help_viewed=formdata["help_"+x.version]||"unsure";
+        if(chinese)result.rating_language="zh-CN";
         Object.assign(r,result,{status:"rated",recorded_utc:now(),draft:{}});save();render();window.scrollTo(0,0);
       };
     }
@@ -138,17 +167,18 @@
       }
     }
     if(!allowStorage)app.insertAdjacentHTML("afterbegin",'<p class="notice">This browser is blocking local storage. Save a progress backup before closing or reloading this page.</p>');
+    if(chinese)chinese.translate(app);
   }
-  if(location.protocol==="file:"){app.innerHTML=panel('<h1>Start the local playtest first</h1><p>Use the launcher in the extracted folder, then enter your participant code in the browser page it opens.</p>');return;}
+  if(location.protocol==="file:"){app.innerHTML=panel('<h1>Start the local playtest first</h1><p>Use the launcher in the extracted folder, then enter your participant code in the browser page it opens.</p>');if(chinese)chinese.translate(app);return;}
   if(!schedule){
     app.innerHTML=panel('<h1>Enter your participant code</h1><p>Use the code from your invitation to open your assigned play order.</p><form id="entry"><label><span>Participant code</span><input name="p" required pattern="[Pp]0[1-6]" maxlength="3" placeholder="P01" autocomplete="off" autocapitalize="characters"></label><button>Open my playtest</button></form>');return;
   }
-  el("badge").textContent="Participant "+code;
+  el("badge").textContent=message("Participant "+code);
   state=empty();
   let saved=null;
   try{saved=localStorage.getItem(key);}catch{allowStorage=false;}
   try{if(saved){const parsed=JSON.parse(saved);validBackup(parsed);state=parsed;}}
-  catch(e){app.innerHTML=panel('<h1>Could not restore local progress</h1><p>'+esc(e.message)+'</p><p>If you already saved a backup, open the same link in a new browser profile and restore your file. Contact the organizer if needed.</p>');return;}
+  catch(e){app.innerHTML=panel('<h1>Could not restore local progress</h1><p>'+esc(chinese&&e instanceof SyntaxError?"浏览器里的进度记录无法读取。":message(e.message))+'</p><p>If you already saved a backup, open the same link in a new browser profile and restore your file. Contact the organizer if needed.</p>');if(chinese)chinese.translate(app);return;}
   render();
   window.addEventListener("storage",ev=>{if(ev.key===key&&ev.newValue){try{const s=JSON.parse(ev.newValue);validBackup(s);state=s;render();}catch{/* Keep this tab's valid data. */}}});
 })();

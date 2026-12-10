@@ -1,0 +1,1 @@
+importScripts('../../worker-common.js');
