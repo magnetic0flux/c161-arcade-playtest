@@ -1,3 +1,9 @@
-# Mini-game playtest
+# STATS C161 · AI Agents as Playtesters
 
-Open the [study page](https://magnetic0flux.github.io/c161-arcade-playtest/) and enter the participant ID supplied by the organizer. Use a desktop or laptop browser. Each game includes attribution and its upstream license. Study responses stay in the browser until the participant exports and returns the score file.
+The [bonus project submission](https://github.com/magnetic0flux/c161-arcade-playtest/tree/submission) contains the source for all eight game versions, anonymous scores and play order, AI prompts and interaction logs, the report, and reproduction instructions.
+
+- [English report (PDF)](https://github.com/magnetic0flux/c161-arcade-playtest/blob/submission/report/Bonus_Report.pdf)
+- [Human ratings and play order](https://github.com/magnetic0flux/c161-arcade-playtest/blob/submission/report/human-panel.csv)
+- [AI scores by game, version and trial](https://github.com/magnetic0flux/c161-arcade-playtest/blob/submission/report/ai-trial-records.csv)
+
+The [participant playtest](https://magnetic0flux.github.io/c161-arcade-playtest/) uses an assigned participant ID and a desktop or laptop browser. Responses are stored in the browser until the participant exports them.
