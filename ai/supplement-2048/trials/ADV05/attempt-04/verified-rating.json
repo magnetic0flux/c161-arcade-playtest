@@ -1,0 +1,23 @@
+{
+  "trial_id": "ADV05",
+  "game": "2048",
+  "version": "A",
+  "trial_number": 2,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b9b-a3d3-76e3-a948-86f873396122",
+  "play_operations": 8,
+  "delivered_inputs": 10,
+  "distinct_screens": 11,
+  "seconds": 31.548,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The arrow keys responded reliably, and seeing two 4s merge into an 8 made me want to set up the next merge.",
+  "displayed_score": "24"
+}

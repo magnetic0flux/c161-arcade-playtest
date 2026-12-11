@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP032",
+  "game": "2048",
+  "version": "B",
+  "trial_number": 2,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b96-3d80-7bd1-9c41-932df057f3af",
+  "play_operations": 8,
+  "delivered_inputs": 8,
+  "distinct_screens": 9,
+  "seconds": 24.361,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The arrow keys worked on every move, and seeing the last merge raise the score to 28 and leave two 8s side by side made me want to keep playing.",
+  "displayed_score": "28"
+}

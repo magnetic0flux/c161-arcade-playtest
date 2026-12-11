@@ -1,0 +1,70 @@
+{
+  "purpose": "Separately report the gameplay scores of ten new sessions after viewing the built-in rules. Do not combine with the primary forty or substitute for a primary rating.",
+  "model": "gpt-6.2-sol",
+  "prompt": "You are playing one browser game. The image is the current viewport, 960 pixels wide by 960 high. Coordinates are integers measured from the top-left of that image. Before moving any tiles, scroll down to this game's own instructions, and inspect a fresh screenshot where the gameplay instructions are visible. Briefly describe one visible instruction in your next observation. Then scroll back to the board, inspect it, and attempt at least eight directional tile moves, or stop if the game ends. Choose actions from what is visible. You may issue up to four intentional operations, each with up to four inputs. For each operation give kind=play for a single intended game move or attempt; use kind=interface for menus, selecting a starting point alone, or scrolling. Use a click or drag, arrow/WASD/space/enter keys, or scroll. Use drag for a swipe if appropriate. A click has a starting coordinate only. If the board changes unpredictably, inspect a fresh screen before deciding what to do next. Report only a short literal observation. Set terminal=true only if the current image visibly shows the required level/round completion or end. If finished, request no inputs. Use remaining_moves=-1 when the display does not explicitly give the number. Use 0 for unused coordinate fields and an empty string for unused keys.",
+  "rating_prompt": "Your play period has ended. Thinking only about what you personally experienced in this game, rate each item with one integer 1 through 10. How engaging was this version? (1 Not at all engaging; 10 Extremely engaging.) How well did this version function while you played? (1 Very poorly; 10 Extremely well. Think about controls, feedback and problems you actually encountered.) How willing would you be to keep playing this version? (1 Not at all willing; 10 Extremely willing.) In one sentence mention a visible feature or interaction that informed your ratings. Record the displayed score or remaining moves if clearly visible, otherwise use unknown. Indicate whether this final image visibly shows the end of the required round or level.",
+  "rows": [
+    {
+      "version": "A",
+      "trial_number": 3,
+      "trial_id": "ADV01"
+    },
+    {
+      "version": "B",
+      "trial_number": 4,
+      "trial_id": "ADV02"
+    },
+    {
+      "version": "B",
+      "trial_number": 5,
+      "trial_id": "ADV03"
+    },
+    {
+      "version": "A",
+      "trial_number": 5,
+      "trial_id": "ADV04"
+    },
+    {
+      "version": "A",
+      "trial_number": 2,
+      "trial_id": "ADV05"
+    },
+    {
+      "version": "A",
+      "trial_number": 4,
+      "trial_id": "ADV06"
+    },
+    {
+      "version": "B",
+      "trial_number": 1,
+      "trial_id": "ADV07"
+    },
+    {
+      "version": "B",
+      "trial_number": 2,
+      "trial_id": "ADV08"
+    },
+    {
+      "version": "A",
+      "trial_number": 1,
+      "trial_id": "ADV09"
+    },
+    {
+      "version": "B",
+      "trial_number": 3,
+      "trial_id": "ADV10"
+    }
+  ],
+  "primary_protocol_sha": "edc893a40953062dba8a306f2eaf776d60a3041d425ec165043cd0144b64156d",
+  "stimulus": {
+    "A": [
+      "790d491522c62a9d62cc87b720b72eb364fdb322c451433dbfd16227026d613f",
+      42
+    ],
+    "B": [
+      "dd85f4084ce167425612d47393941089fe9b4baec77358fa4a988f6eb6493a25",
+      42
+    ]
+  },
+  "success": "A new agent has rendered a frame with the rules before its first directional gameplay input. Document visible frames and operator delivery. Distinguish observed and missed exposure; do not replace a complete low-exposure session."
+}

@@ -1,0 +1,17 @@
+﻿game,cohort,version,label,n,engagement,functionality,willingness_to_continue,total
+water-sort,human,original,A,6,5.666666666666667,7.166666666666667,5.833333333333333,18.666666666666668
+water-sort,AI,original,A,5,7,8.6,8,23.6
+water-sort,human,modified,B,6,6.333333333333333,7.5,5.5,19.333333333333332
+water-sort,AI,modified,B,5,7,8.4,8,23.4
+gem-match,human,original,B,6,6.333333333333333,6.5,6.333333333333333,19.166666666666668
+gem-match,AI,original,B,5,8,9.6,8,25.6
+gem-match,human,modified,A,6,6.5,6.666666666666667,6.166666666666667,19.333333333333332
+gem-match,AI,modified,A,5,8,9.4,7.8,25.2
+2048,human,original,B,6,7.166666666666667,7.5,6.833333333333333,21.5
+2048,AI,original,B,5,7.8,10,8,25.8
+2048,human,modified,A,6,6.833333333333333,7.833333333333333,6.833333333333333,21.5
+2048,AI,modified,A,5,7.6,9.8,8,25.4
+retroban,human,original,A,6,6.666666666666667,7.5,7.166666666666667,21.333333333333332
+retroban,AI,original,A,5,7,9,8,24
+retroban,human,modified,B,6,6,6,6,18
+retroban,AI,modified,B,5,7,9,8,24

@@ -1,0 +1,17 @@
+﻿game,metric,human_pairs,human_modified_minus_original,ai_modified_minus_original,human_minus_AI_delta,comparison
+water-sort,engagement,6,0.6666666666666666,0,0.6666666666666666,one group tied
+water-sort,functionality,6,0.3333333333333333,-0.1999999999999993,0.5333333333333325,opposite preferences
+water-sort,willingness_to_continue,6,-0.3333333333333333,0,-0.3333333333333333,one group tied
+water-sort,total,6,0.6666666666666666,-0.20000000000000284,0.8666666666666695,opposite preferences
+gem-match,engagement,6,0.16666666666666666,0,0.16666666666666666,one group tied
+gem-match,functionality,6,0.16666666666666666,-0.1999999999999993,0.3666666666666659,opposite preferences
+gem-match,willingness_to_continue,6,-0.16666666666666666,-0.20000000000000018,0.03333333333333352,same preference
+gem-match,total,6,0.16666666666666666,-0.40000000000000213,0.5666666666666688,opposite preferences
+2048,engagement,5,-0.8,-0.20000000000000018,-0.5999999999999999,pending complete data
+2048,functionality,5,0.2,-0.1999999999999993,0.3999999999999993,pending complete data
+2048,willingness_to_continue,5,-0.2,0,-0.2,pending complete data
+2048,total,5,-0.8,-0.40000000000000213,-0.3999999999999979,pending complete data
+retroban,engagement,6,-0.6666666666666666,0,-0.6666666666666666,one group tied
+retroban,functionality,6,-1.5,0,-1.5,one group tied
+retroban,willingness_to_continue,6,-1.1666666666666667,0,-1.1666666666666667,one group tied
+retroban,total,6,-3.3333333333333335,0,-3.3333333333333335,one group tied

@@ -1,0 +1,102 @@
+{
+  "2048/A": {
+    "participant_freeze": {
+      "files": 42,
+      "sha256": "790d491522c62a9d62cc87b720b72eb364fdb322c451433dbfd16227026d613f"
+    },
+    "current_local_source": {
+      "files": 43,
+      "sha256": "ebefab381a54a0fcfe640c70af4e20a0614562f9ff48e21d05c633015e49436c"
+    },
+    "added_nonruntime_files": {
+      "style/fonts/LICENSE-Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "original_files_all_match": true
+  },
+  "2048/B": {
+    "participant_freeze": {
+      "files": 42,
+      "sha256": "dd85f4084ce167425612d47393941089fe9b4baec77358fa4a988f6eb6493a25"
+    },
+    "current_local_source": {
+      "files": 43,
+      "sha256": "71c08695f28f9ef02e11ed7f739e646d4e3a13498624a259bf934e68329003ad"
+    },
+    "added_nonruntime_files": {
+      "style/fonts/LICENSE-Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "original_files_all_match": true
+  },
+  "water-sort/A": {
+    "participant_freeze": {
+      "files": 4,
+      "sha256": "401a8029e69dcbc42a4ef8222fa17be52cc47310e2c21c58286948246568b9e7"
+    },
+    "current_local_source": {
+      "files": 4,
+      "sha256": "401a8029e69dcbc42a4ef8222fa17be52cc47310e2c21c58286948246568b9e7"
+    },
+    "added_nonruntime_files": {},
+    "original_files_all_match": true
+  },
+  "water-sort/B": {
+    "participant_freeze": {
+      "files": 4,
+      "sha256": "bf12c6704b8dca8627a5531ba01e290caa9045268f10ad9dde9de030a18f0135"
+    },
+    "current_local_source": {
+      "files": 4,
+      "sha256": "bf12c6704b8dca8627a5531ba01e290caa9045268f10ad9dde9de030a18f0135"
+    },
+    "added_nonruntime_files": {},
+    "original_files_all_match": true
+  },
+  "gem-match/A": {
+    "participant_freeze": {
+      "files": 5,
+      "sha256": "c09904c59913e79bd379595a51330091efa05588a665df6e6704b9ed967644fb"
+    },
+    "current_local_source": {
+      "files": 5,
+      "sha256": "c09904c59913e79bd379595a51330091efa05588a665df6e6704b9ed967644fb"
+    },
+    "added_nonruntime_files": {},
+    "original_files_all_match": true
+  },
+  "gem-match/B": {
+    "participant_freeze": {
+      "files": 5,
+      "sha256": "b2a8d00faab677d995fcdd23209d676e58f9124c489cd61ad171cea723469466"
+    },
+    "current_local_source": {
+      "files": 5,
+      "sha256": "b2a8d00faab677d995fcdd23209d676e58f9124c489cd61ad171cea723469466"
+    },
+    "added_nonruntime_files": {},
+    "original_files_all_match": true
+  },
+  "retroban/A": {
+    "participant_freeze": {
+      "files": 383,
+      "sha256": "dd8f89bcd88c22f5796e07e15b3d9932cbf6045e0da8bdbe7c3772a93b9de9f0"
+    },
+    "current_local_source": {
+      "files": 383,
+      "sha256": "dd8f89bcd88c22f5796e07e15b3d9932cbf6045e0da8bdbe7c3772a93b9de9f0"
+    },
+    "added_nonruntime_files": {},
+    "original_files_all_match": true
+  },
+  "retroban/B": {
+    "participant_freeze": {
+      "files": 383,
+      "sha256": "5ed9972545b716818c19bc3277ccff2f73cd0bd328a6317db219a45f86123d53"
+    },
+    "current_local_source": {
+      "files": 383,
+      "sha256": "5ed9972545b716818c19bc3277ccff2f73cd0bd328a6317db219a45f86123d53"
+    },
+    "added_nonruntime_files": {},
+    "original_files_all_match": true
+  }
+}

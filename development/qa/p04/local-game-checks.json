@@ -1,0 +1,190 @@
+{
+  "started_utc": "2026-12-10T07:56:04.915781+00:00",
+  "prefix": "/c161-arcade-playtest/",
+  "games": {
+    "water-sort/A": {
+      "play": {
+        "tubes": 5,
+        "source": 1,
+        "destination": 4,
+        "selection_outline": [
+          "3px",
+          "none",
+          "rgb(0, 0, 0)"
+        ],
+        "moves_after_pour": 1,
+        "moves_after_undo": 0,
+        "screenshot": "water-sort-A-selected.png",
+        "start_label": "开始",
+        "undo_label": "撤销"
+      },
+      "requests": 3,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "water-sort/B": {
+      "play": {
+        "tubes": 5,
+        "source": 1,
+        "destination": 4,
+        "selection_outline": [
+          "4px",
+          "solid",
+          "rgb(255, 225, 115)"
+        ],
+        "moves_after_pour": 1,
+        "moves_after_undo": 0,
+        "screenshot": "water-sort-B-selected.png",
+        "start_label": "开始",
+        "undo_label": "撤销"
+      },
+      "requests": 3,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "gem-match/A": {
+      "play": {
+        "initial": 30,
+        "terminal_steps": 0,
+        "reset": 30,
+        "dead_boards": 0,
+        "invalid_status": "没有消除，请试试其他交换。",
+        "terminal_status": "步数用完了！点击“新棋盘”再玩一局。",
+        "screenshot": "gem-match-A-terminal.png"
+      },
+      "requests": 4,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "gem-match/B": {
+      "play": {
+        "initial": 20,
+        "terminal_steps": 0,
+        "reset": 20,
+        "dead_boards": 0,
+        "invalid_status": "没有消除，请试试其他交换。",
+        "terminal_status": "步数用完了！点击“新棋盘”再玩一局。",
+        "screenshot": "gem-match-B-terminal.png"
+      },
+      "requests": 4,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "2048/A": {
+      "play": {
+        "instructions": "玩法： 按方向键或滑动，让所有方块向同一方向移动。两个数字相同的方块滑到一起，会合并成它们的和。例如，将两个相邻的 2 向左滑动，就能合成一个 4。继续合并，直到得到 2048。",
+        "arrow_moves": 4,
+        "merge_points": 12,
+        "same_tab_saved_moves": 4,
+        "screenshots": [
+          "2048-A-instructions.png",
+          "2048-A-played.png"
+        ]
+      },
+      "requests": 27,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "2048/B": {
+      "play": {
+        "instructions": "玩法： 用方向键或在棋盘上滑动来移动方块。两个数字相同的方块相碰时，就会合并成一个！",
+        "arrow_moves": 4,
+        "merge_points": 12,
+        "same_tab_saved_moves": 4,
+        "screenshots": [
+          "2048-B-instructions.png",
+          "2048-B-played.png"
+        ]
+      },
+      "requests": 27,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "retroban/A": {
+      "play": {
+        "instructions": "玩法说明\n\n把箱子推到目标位置即可过关。步数越少越好。\n\n用方向键移动人物。在手机或平板上，轻点想前往方向上的格子即可移动。\n\nR：重新开始本关。\n\nU 或 Z：撤销上一步。\n\nN 或 .：下一关。\n\nP 或 ,：上一关。\n\n按 C 或点击页面顶部的关卡集名称：选择关卡集。\n\nA：开启或关闭人物动画。\n\nS：显示解法。\n\nH 或 ?：显示此帮助窗口。\n\nCopyright © 2025 Oliver Lau <oliverⓐersatzworld.net>\n\n确定",
+        "keys": [
+          "ArrowLeft",
+          "ArrowDown",
+          "ArrowLeft",
+          "ArrowUp"
+        ],
+        "pushed_boxes": 1,
+        "undo_restored": true,
+        "screenshots": [
+          "retroban-A-help.png",
+          "retroban-A-push.png"
+        ]
+      },
+      "requests": 16,
+      "http_errors": [],
+      "page_errors": []
+    },
+    "retroban/B": {
+      "play": {
+        "instructions": "玩法说明\n\n每个目标位置都放上一个箱子，即可过关。箱子只有在你推动时才会移动。你不能拉箱子，也不能一次推两个箱子。\n\n按方向键，或轻点想前往方向上的格子来移动。要推箱子，先站在箱子后面，再朝箱子走。箱子前方的格子必须是空的。\n\nR：重新开始本关。\n\nU 或 Z：撤销上一步。\n\nN 或 .：下一关。\n\nP 或 ,：上一关。\n\n按 C 或点击页面顶部的关卡集名称：选择关卡集。\n\nA：开启或关闭人物动画。\n\nS：显示解法。\n\nH 或 ?：显示此帮助窗口。\n\nCopyright © 2025 Oliver Lau <oliverⓐersatzworld.net>\n\n确定",
+        "keys": [
+          "ArrowLeft",
+          "ArrowDown",
+          "ArrowLeft",
+          "ArrowUp"
+        ],
+        "pushed_boxes": 1,
+        "undo_restored": true,
+        "screenshots": [
+          "retroban-B-help.png",
+          "retroban-B-push.png"
+        ]
+      },
+      "requests": 16,
+      "http_errors": [],
+      "page_errors": []
+    }
+  },
+  "isolation": {
+    "water-sort": {
+      "all_four_untouched_on_first_visit": true,
+      "same_tab_reads_own_saved_value": true,
+      "fresh_chinese_tab_empty": true,
+      "site_local_storage_keys": 0,
+      "worker_scopes": {},
+      "cache_count": 0
+    },
+    "gem-match": {
+      "all_four_untouched_on_first_visit": true,
+      "same_tab_reads_own_saved_value": true,
+      "fresh_chinese_tab_empty": true,
+      "site_local_storage_keys": 0,
+      "worker_scopes": {},
+      "cache_count": 0
+    },
+    "2048": {
+      "all_four_untouched_on_first_visit": true,
+      "same_tab_reads_own_saved_value": true,
+      "fresh_chinese_tab_empty": true,
+      "site_local_storage_keys": 0,
+      "worker_scopes": {
+        "ENA": "/c161-arcade-playtest/games/2048/A/",
+        "ENB": "/c161-arcade-playtest/games/2048/B/",
+        "ZHA": "/c161-arcade-playtest/study/games-zh/2048/A/",
+        "ZHB": "/c161-arcade-playtest/study/games-zh/2048/B/"
+      },
+      "cache_count": 4
+    },
+    "retroban": {
+      "all_four_untouched_on_first_visit": true,
+      "same_tab_reads_own_saved_value": true,
+      "fresh_chinese_tab_empty": true,
+      "site_local_storage_keys": 0,
+      "worker_scopes": {
+        "ENA": "/c161-arcade-playtest/games/retroban/A/",
+        "ENB": "/c161-arcade-playtest/games/retroban/B/",
+        "ZHA": "/c161-arcade-playtest/study/games-zh/retroban/A/",
+        "ZHB": "/c161-arcade-playtest/study/games-zh/retroban/B/"
+      },
+      "cache_count": 4
+    }
+  },
+  "browser": "158.0.8127.108",
+  "ended_utc": "2026-12-10T07:56:14.273464+00:00"
+}

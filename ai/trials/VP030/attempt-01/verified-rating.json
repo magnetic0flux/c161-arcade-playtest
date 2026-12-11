@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP030",
+  "game": "2048",
+  "version": "A",
+  "trial_number": 2,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b96-3c75-7a52-9673-6293119a36ff",
+  "play_operations": 8,
+  "delivered_inputs": 8,
+  "distinct_screens": 9,
+  "seconds": 24.639,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "Pressing left merged two 4s into an 8, and the score jumped from 20 to 28.",
+  "displayed_score": "28"
+}

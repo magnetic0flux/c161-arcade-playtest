@@ -1,0 +1,23 @@
+{
+  "trial_id": "WSV10",
+  "game": "water-sort",
+  "version": "A",
+  "trial_number": 2,
+  "engagement": 7,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 25,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25ba0-7040-7b30-8585-5aa7eb631e64",
+  "play_operations": 5,
+  "delivered_inputs": 11,
+  "distinct_screens": 12,
+  "seconds": 36.831,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The selected tube lifted before each pour, which made it easy to see which color I was about to move.",
+  "displayed_score": "unknown"
+}

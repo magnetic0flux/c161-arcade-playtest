@@ -1,0 +1,9 @@
+--- original/index.html
++++ modified/index.html
+@@ -90,5 +90,5 @@
+ 
+     <p class="game-explanation">
+-      <strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> or <strong>swipe the board</strong> to move the tiles. When two tiles with the same number touch, they <strong>merge into one!</strong>
++      <strong class="important">How to play:</strong> Press an <strong>arrow key</strong> or <strong>swipe</strong> to slide all tiles in that direction. Two equal tiles sliding together merge into their sum. For example, slide two adjacent <strong>2</strong> tiles left to make a <strong>4</strong>. Keep merging until you reach 2048.
+     </p>
+     <hr>

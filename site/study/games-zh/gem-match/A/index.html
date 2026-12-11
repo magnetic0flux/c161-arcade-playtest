@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <base href="../../../../games/gem-match/A/">
+  <script src="tab-storage.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>宝石消消乐</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>💎 宝石消消乐</h1>
+      <p class="tagline">交换宝石，让三颗排成一线，触发连锁消除。</p>
+    </header>
+
+    <section class="hud" aria-label="游戏数据">
+      <div class="stat"><span class="stat-label">得分</span><span class="stat-value" id="score">0</span></div>
+      <div class="stat"><span class="stat-label">剩余步数</span><span class="stat-value" id="moves">30</span></div>
+      <div class="stat"><span class="stat-label">最高分</span><span class="stat-value" id="best">0</span></div>
+    </section>
+
+    <div class="stage">
+      <canvas id="game" width="480" height="480"></canvas>
+      <p class="message" id="message">先点一颗宝石，再点相邻的一颗进行交换。</p>
+    </div>
+
+    <footer class="controls">
+      <button class="btn" id="restart">新棋盘</button>
+    </footer>
+  </main>
+
+  <script src="../../../study/games-zh/gem-match/A/game-zh.js"></script>
+</body>
+</html>

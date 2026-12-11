@@ -1,0 +1,63 @@
+{
+  "human_participants_received": 6,
+  "human_participants_complete": 5,
+  "human_ratings": 47,
+  "human_retest_scored": 3,
+  "human_retest_started_unscored": 0,
+  "human_assigned_slots_with_scores": 48,
+  "human_makeups_used": 1,
+  "first_play_complete": false,
+  "participants_with_all_scores": 6,
+  "ai_ratings": 40,
+  "all_games_complete": true,
+  "coverage": [
+    {
+      "game": "water-sort",
+      "humans_original": 6,
+      "humans_modified": 6,
+      "human_pairs": 6,
+      "original_first": 3,
+      "modified_first": 3,
+      "order_adherent": true,
+      "ai_original": 5,
+      "ai_modified": 5,
+      "comparison_ready": true
+    },
+    {
+      "game": "gem-match",
+      "humans_original": 6,
+      "humans_modified": 6,
+      "human_pairs": 6,
+      "original_first": 3,
+      "modified_first": 3,
+      "order_adherent": true,
+      "ai_original": 5,
+      "ai_modified": 5,
+      "comparison_ready": true
+    },
+    {
+      "game": "2048",
+      "humans_original": 6,
+      "humans_modified": 6,
+      "human_pairs": 6,
+      "original_first": 3,
+      "modified_first": 3,
+      "order_adherent": true,
+      "ai_original": 5,
+      "ai_modified": 5,
+      "comparison_ready": true
+    },
+    {
+      "game": "retroban",
+      "humans_original": 6,
+      "humans_modified": 6,
+      "human_pairs": 6,
+      "original_first": 3,
+      "modified_first": 3,
+      "order_adherent": true,
+      "ai_original": 5,
+      "ai_modified": 5,
+      "comparison_ready": true
+    }
+  ]
+}

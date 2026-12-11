@@ -1,0 +1,3 @@
+"study_id","participant_id","eligibility_confirmed","game","version","assigned_sequence","assigned_order","actual_sequence","actual_order","status","first_opened_utc","last_opened_utc","open_count","recorded_utc","stop_reason","action_attempts","active_minutes","moves_remaining","help_viewed","engagement","functionality","willingness_to_continue"
+"c161-mini-v1-retest","P06","yes","retroban","A","1","1","1","1","rated","2000-01-01T08:28:11.057Z","2000-01-01T08:28:11.057Z","1","2000-01-01T08:29:48.896Z","target_reached","76","","","yes","5","5","5"
+"c161-mini-v1-retest","P06","yes","retroban","B","2","2","2","2","rated","2000-01-01T08:29:51.671Z","2000-01-01T08:29:51.671Z","1","2000-01-01T08:31:11.184Z","target_reached","322","","","yes","3","3","3"

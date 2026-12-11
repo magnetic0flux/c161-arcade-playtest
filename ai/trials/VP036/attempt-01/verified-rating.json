@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP036",
+  "game": "water-sort",
+  "version": "B",
+  "trial_number": 4,
+  "engagement": 7,
+  "functionality": 9,
+  "willingness_to_continue": 8,
+  "total": 24,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b96-7819-7092-989f-552aa485674b",
+  "play_operations": 5,
+  "delivered_inputs": 11,
+  "distinct_screens": 4,
+  "seconds": 12.329,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The distinct color layers and the move counter made it easy to see what each two-click pour accomplished.",
+  "displayed_score": "unknown"
+}

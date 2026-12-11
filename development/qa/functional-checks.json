@@ -1,0 +1,152 @@
+{
+  "water-sort/A": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "tubes": 5,
+      "source": 1,
+      "destination": 4,
+      "selection_outline": [
+        "3px",
+        "none",
+        "rgb(0, 0, 0)"
+      ],
+      "moves_after_pour": 1,
+      "moves_after_undo": 0,
+      "screenshot": "water-sort-A-selected.png"
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "water-sort/B": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "tubes": 5,
+      "source": 1,
+      "destination": 4,
+      "selection_outline": [
+        "4px",
+        "solid",
+        "rgb(255, 225, 115)"
+      ],
+      "moves_after_pour": 1,
+      "moves_after_undo": 0,
+      "screenshot": "water-sort-B-selected.png"
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "gem-match/A": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "initial": 30,
+      "successful_swaps_to_zero": 30,
+      "invalid_swap_free": true,
+      "terminal_status": "Out of moves! Press New Board.",
+      "game_points_at_zero": 3630,
+      "restart_moves": 30,
+      "dead_boards_moves_remaining": [],
+      "screenshot": "gem-match-A-limit.png"
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "gem-match/B": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "initial": 20,
+      "successful_swaps_to_zero": 20,
+      "invalid_swap_free": true,
+      "terminal_status": "Out of moves! Press New Board.",
+      "game_points_at_zero": 1350,
+      "restart_moves": 20,
+      "dead_boards_moves_remaining": [],
+      "screenshot": "gem-match-B-limit.png"
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "2048/A": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "arrow_key_moves": 4,
+      "game_points_after_merge": 8,
+      "reload_moves": 4,
+      "fresh_same_variant_tab_moves": 0,
+      "sitewide_saved_keys": 0,
+      "instructions": "How to play: Press an arrow key or swipe to slide all tiles in that direction. Two equal tiles sliding together merge into their sum. For example, slide two adjacent 2 tiles left to make a 4. Keep merging until you reach 2048.",
+      "screenshots": [
+        "2048-A-played.png",
+        "2048-A-instructions.png"
+      ]
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "2048/B": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "arrow_key_moves": 4,
+      "game_points_after_merge": 4,
+      "reload_moves": 4,
+      "fresh_same_variant_tab_moves": 0,
+      "sitewide_saved_keys": 0,
+      "instructions": "How to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one!",
+      "screenshots": [
+        "2048-B-played.png",
+        "2048-B-instructions.png"
+      ]
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "retroban/A": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "default_level_fragment": "collection=Novoban;level=1",
+      "key_sequence": [
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowUp"
+      ],
+      "pushed_boxes": 1,
+      "board_restored_on_undo": true,
+      "how_to_play": "How to play\n\nPush the boxes onto the goals to win. The fewer moves, the better.\n\nUse the arrow keys to move the player. On mobile devices tap a field in the direction you want the player to move to.\n\nR: Restart level.\n\nU or Z: Undo last step.\n\nN or .: Go to next level.\n\nP or ,: Go to previous level.\n\nC or click on collection name on the top of the page: Choose level collection.\n\nA: Toggle player's animation.\n\nS: Show solution.\n\nH or ?: Show this help dialog.\n\nCopyright © 2025 Oliver Lau <oliverⓐersatzworld.net>\n\nOK",
+      "screenshots": [
+        "retroban-A-pushed.png",
+        "retroban-A-help.png"
+      ]
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  },
+  "retroban/B": {
+    "browser": "158.0.8127.108",
+    "details": {
+      "default_level_fragment": "collection=Novoban;level=1",
+      "key_sequence": [
+        "ArrowLeft",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowUp"
+      ],
+      "pushed_boxes": 1,
+      "board_restored_on_undo": true,
+      "how_to_play": "How to play\n\nFinish the level by placing one box on each goal. A box moves only when you push it. You cannot pull a box or push two boxes at once.\n\nUse an arrow key, or tap a space in the direction you want to move. To push a box, stand behind it and move toward it. The space beyond the box must be clear.\n\nR: Restart level.\n\nU or Z: Undo last step.\n\nN or .: Go to next level.\n\nP or ,: Go to previous level.\n\nC or click on collection name on the top of the page: Choose level collection.\n\nA: Toggle player's animation.\n\nS: Show solution.\n\nH or ?: Show this help dialog.\n\nCopyright © 2025 Oliver Lau <oliverⓐersatzworld.net>\n\nOK",
+      "screenshots": [
+        "retroban-B-pushed.png",
+        "retroban-B-help.png"
+      ]
+    },
+    "script_errors": [],
+    "http_errors": [],
+    "external_requests": []
+  }
+}

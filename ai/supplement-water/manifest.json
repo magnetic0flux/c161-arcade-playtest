@@ -1,0 +1,152 @@
+{
+  "purpose": "Post-primary new single-click diagnostic; report separately. Retain all complete ratings even if exposure is weak.",
+  "model": "gpt-6.2-sol",
+  "prompt": "Play this browser game until you have attempted five intentional pours or reached the end of a level, whichever comes first. The screenshot is the entire current viewport, 960 by 960 pixels. Coordinates are integer pixels from the top-left. Choose at most ONE click for this screenshot. First select the source tube with a single click, inspect the next screenshot yourself, and only then decide and click its destination. This applies to every pour. Mark start/menu clicks and source-only clicks as kind=interface. Mark each intended destination click as kind=play. Give only a short literal observation of the latest image. Set terminal=true and return no inputs only if the image visibly shows the level is over. Use remaining_moves=-1 unless a remaining-moves number is explicitly displayed. Use 0 for unused coordinate fields and an empty string for the unused key.",
+  "action_schema": {
+    "type": "object",
+    "properties": {
+      "observation": {
+        "type": "string"
+      },
+      "terminal": {
+        "type": "boolean"
+      },
+      "remaining_moves": {
+        "type": "integer"
+      },
+      "operations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "play",
+                "interface"
+              ]
+            },
+            "inputs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "click"
+                    ]
+                  },
+                  "x": {
+                    "type": "integer"
+                  },
+                  "y": {
+                    "type": "integer"
+                  },
+                  "x2": {
+                    "type": "integer"
+                  },
+                  "y2": {
+                    "type": "integer"
+                  },
+                  "key": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "type",
+                  "x",
+                  "y",
+                  "x2",
+                  "y2",
+                  "key"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 1
+            }
+          },
+          "required": [
+            "kind",
+            "inputs"
+          ],
+          "additionalProperties": false
+        },
+        "maxItems": 1
+      }
+    },
+    "required": [
+      "observation",
+      "terminal",
+      "remaining_moves",
+      "operations"
+    ],
+    "additionalProperties": false
+  },
+  "rating_prompt": "Your play period has ended. Thinking only about what you personally experienced in this game, rate each item with one integer 1 through 10. How engaging was this version? (1 Not at all engaging; 10 Extremely engaging.) How well did this version function while you played? (1 Very poorly; 10 Extremely well. Think about controls, feedback and problems you actually encountered.) How willing would you be to keep playing this version? (1 Not at all willing; 10 Extremely willing.) In one sentence mention a visible feature or interaction that informed your ratings. Record the displayed score or remaining moves if clearly visible, otherwise use unknown. Indicate whether this final image visibly shows the end of the required round or level.",
+  "rows": [
+    {
+      "version": "A",
+      "trial_number": 5,
+      "trial_id": "WSV01"
+    },
+    {
+      "version": "B",
+      "trial_number": 3,
+      "trial_id": "WSV02"
+    },
+    {
+      "version": "B",
+      "trial_number": 1,
+      "trial_id": "WSV03"
+    },
+    {
+      "version": "A",
+      "trial_number": 1,
+      "trial_id": "WSV04"
+    },
+    {
+      "version": "B",
+      "trial_number": 5,
+      "trial_id": "WSV05"
+    },
+    {
+      "version": "B",
+      "trial_number": 2,
+      "trial_id": "WSV06"
+    },
+    {
+      "version": "A",
+      "trial_number": 3,
+      "trial_id": "WSV07"
+    },
+    {
+      "version": "A",
+      "trial_number": 4,
+      "trial_id": "WSV08"
+    },
+    {
+      "version": "B",
+      "trial_number": 4,
+      "trial_id": "WSV09"
+    },
+    {
+      "version": "A",
+      "trial_number": 2,
+      "trial_id": "WSV10"
+    }
+  ],
+  "stimulus": {
+    "A": [
+      "401a8029e69dcbc42a4ef8222fa17be52cc47310e2c21c58286948246568b9e7",
+      4
+    ],
+    "B": [
+      "bf12c6704b8dca8627a5531ba01e290caa9045268f10ad9dde9de030a18f0135",
+      4
+    ]
+  },
+  "primary_protocol_sha": "edc893a40953062dba8a306f2eaf776d60a3041d425ec165043cd0144b64156d",
+  "visual_check": "For each destination click retain the prior source click and intervening screenshot. Independently count the known selected-outline RGB pixels after play. The participants receive no feature description, color name or assignment."
+}

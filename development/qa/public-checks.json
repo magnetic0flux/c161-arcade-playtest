@@ -1,0 +1,256 @@
+{
+  "started_utc": "2026-12-09T16:17:53.450910+00:00",
+  "base_url": "https://magnetic0flux.github.io/c161-arcade-playtest/",
+  "games": {
+    "water-sort/A": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/water-sort/A/",
+      "normalized_html_sha256": "7566a5ec0d7f87d9ab91f8bb381f1624d3edfe930b2270233a463391812f48bd",
+      "details": {
+        "tubes": 5,
+        "source": 1,
+        "destination": 4,
+        "selection_outline": [
+          "3px",
+          "none",
+          "rgb(0, 0, 0)"
+        ],
+        "moves_after_pour": 1,
+        "moves_after_undo": 0,
+        "screenshot": "water-sort-A-selected.png"
+      },
+      "service_worker": null,
+      "loaded_paths": 3,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "water-sort/B": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/water-sort/B/",
+      "normalized_html_sha256": "c9a308bee6a3b2067ec06b467fc67a731bb1c707fc1b8479e3c671605c40ce8c",
+      "details": {
+        "tubes": 5,
+        "source": 1,
+        "destination": 4,
+        "selection_outline": [
+          "4px",
+          "solid",
+          "rgb(255, 225, 115)"
+        ],
+        "moves_after_pour": 1,
+        "moves_after_undo": 0,
+        "screenshot": "water-sort-B-selected.png"
+      },
+      "service_worker": null,
+      "loaded_paths": 3,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "gem-match/A": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/gem-match/A/",
+      "normalized_html_sha256": "5d865ece77791f71b02b321806f952dabc11b8e1421b70d4700f626792eec8ab",
+      "details": {
+        "initial": 30,
+        "successful_swaps_to_zero": 30,
+        "invalid_swap_free": true,
+        "terminal_status": "Out of moves! Press New Board.",
+        "game_points_at_zero": 2590,
+        "restart_moves": 30,
+        "dead_boards_moves_remaining": [],
+        "screenshot": "gem-match-A-limit.png"
+      },
+      "service_worker": null,
+      "loaded_paths": 4,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "gem-match/B": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/gem-match/B/",
+      "normalized_html_sha256": "f92322d3d25405d9c55e98e937a0dbf1f89e57320fe128868d8e0b3dc27f7600",
+      "details": {
+        "initial": 20,
+        "successful_swaps_to_zero": 20,
+        "invalid_swap_free": true,
+        "terminal_status": "Out of moves! Press New Board.",
+        "game_points_at_zero": 1200,
+        "restart_moves": 20,
+        "dead_boards_moves_remaining": [],
+        "screenshot": "gem-match-B-limit.png"
+      },
+      "service_worker": null,
+      "loaded_paths": 4,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "2048/A": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/A/",
+      "normalized_html_sha256": "c1daaf51f9ff14a619549b3809a529cd3156ea4dfb2968266e10477c51291112",
+      "details": {
+        "arrow_key_moves": 4,
+        "game_points_after_merge": 12,
+        "reload_moves": 4,
+        "fresh_same_variant_tab_moves": 0,
+        "sitewide_saved_keys": 0,
+        "instructions": "How to play: Press an arrow key or swipe to slide all tiles in that direction. Two equal tiles sliding together merge into their sum. For example, slide two adjacent 2 tiles left to make a 4. Keep merging until you reach 2048.",
+        "screenshots": [
+          "2048-A-played.png",
+          "2048-A-instructions.png"
+        ]
+      },
+      "service_worker": {
+        "scope": "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/A/",
+        "worker": "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/A/sw.js?v=2.8.0",
+        "cache_names": [
+          "hanazar-2048|https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/A/|v2.8.0"
+        ],
+        "cached_entries": 39,
+        "foreign_entries": []
+      },
+      "loaded_paths": 40,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "2048/B": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/B/",
+      "normalized_html_sha256": "5faaada03093dcd7f26d5306549db150c3b3d9f2b52b6a79ce0f88d6b422ea00",
+      "details": {
+        "arrow_key_moves": 4,
+        "game_points_after_merge": 4,
+        "reload_moves": 4,
+        "fresh_same_variant_tab_moves": 0,
+        "sitewide_saved_keys": 0,
+        "instructions": "How to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one!",
+        "screenshots": [
+          "2048-B-played.png",
+          "2048-B-instructions.png"
+        ]
+      },
+      "service_worker": {
+        "scope": "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/B/",
+        "worker": "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/B/sw.js?v=2.8.0",
+        "cache_names": [
+          "hanazar-2048|https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/B/|v2.8.0"
+        ],
+        "cached_entries": 39,
+        "foreign_entries": []
+      },
+      "loaded_paths": 40,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "retroban/A": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/A/",
+      "normalized_html_sha256": "5c0354322bd28522c02c8c083e20078711a8b5338d3926048dff0a51c2a437da",
+      "details": {
+        "default_level_fragment": "collection=Novoban;level=1",
+        "key_sequence": [
+          "ArrowLeft",
+          "ArrowDown",
+          "ArrowLeft",
+          "ArrowUp"
+        ],
+        "pushed_boxes": 1,
+        "board_restored_on_undo": true,
+        "how_to_play": "How to play\n\nPush the boxes onto the goals to win. The fewer moves, the better.\n\nUse the arrow keys to move the player. On mobile devices tap a field in the direction you want the player to move to.\n\nR: Restart level.\n\nU or Z: Undo last step.\n\nN or .: Go to next level.\n\nP or ,: Go to previous level.\n\nC or click on collection name on the top of the page: Choose level collection.\n\nA: Toggle player's animation.\n\nS: Show solution.\n\nH or ?: Show this help dialog.\n\nCopyright © 2025 Oliver Lau <oliverⓐersatzworld.net>\n\nOK",
+        "screenshots": [
+          "retroban-A-pushed.png",
+          "retroban-A-help.png"
+        ]
+      },
+      "service_worker": {
+        "scope": "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/A/",
+        "worker": "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/A/service-worker.js",
+        "cache_names": [
+          "retroban-local-v1:https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/A/"
+        ],
+        "cached_entries": 6,
+        "foreign_entries": []
+      },
+      "loaded_paths": 15,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    },
+    "retroban/B": {
+      "url": "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/B/",
+      "normalized_html_sha256": "9a869e1371d41fe486b535f937ad6f22e2e0ff411b1ad580809a62a5e106248a",
+      "details": {
+        "default_level_fragment": "collection=Novoban;level=1",
+        "key_sequence": [
+          "ArrowLeft",
+          "ArrowDown",
+          "ArrowLeft",
+          "ArrowUp"
+        ],
+        "pushed_boxes": 1,
+        "board_restored_on_undo": true,
+        "how_to_play": "How to play\n\nFinish the level by placing one box on each goal. A box moves only when you push it. You cannot pull a box or push two boxes at once.\n\nUse an arrow key, or tap a space in the direction you want to move. To push a box, stand behind it and move toward it. The space beyond the box must be clear.\n\nR: Restart level.\n\nU or Z: Undo last step.\n\nN or .: Go to next level.\n\nP or ,: Go to previous level.\n\nC or click on collection name on the top of the page: Choose level collection.\n\nA: Toggle player's animation.\n\nS: Show solution.\n\nH or ?: Show this help dialog.\n\nCopyright © 2025 Oliver Lau <oliverⓐersatzworld.net>\n\nOK",
+        "screenshots": [
+          "retroban-B-pushed.png",
+          "retroban-B-help.png"
+        ]
+      },
+      "service_worker": {
+        "scope": "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/B/",
+        "worker": "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/B/service-worker.js",
+        "cache_names": [
+          "retroban-local-v1:https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/B/"
+        ],
+        "cached_entries": 6,
+        "foreign_entries": []
+      },
+      "loaded_paths": 15,
+      "script_errors": [],
+      "http_errors": [],
+      "failed_requests": [],
+      "navigation_cancelled_requests": [],
+      "outside_mount": []
+    }
+  },
+  "cache_coexistence": {
+    "2048": {
+      "scopes": [
+        "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/A/",
+        "https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/B/"
+      ],
+      "names": [
+        "hanazar-2048|https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/A/|v2.8.0",
+        "hanazar-2048|https://magnetic0flux.github.io/c161-arcade-playtest/games/2048/B/|v2.8.0"
+      ]
+    },
+    "retroban": {
+      "scopes": [
+        "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/A/",
+        "https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/B/"
+      ],
+      "names": [
+        "retroban-local-v1:https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/A/",
+        "retroban-local-v1:https://magnetic0flux.github.io/c161-arcade-playtest/games/retroban/B/"
+      ]
+    }
+  },
+  "browser": "158.0.8127.108",
+  "project_root": {
+    "url": "https://magnetic0flux.github.io/c161-arcade-playtest/",
+    "status": 200
+  },
+  "finished_utc": "2026-12-09T16:18:26.067956+00:00"
+}

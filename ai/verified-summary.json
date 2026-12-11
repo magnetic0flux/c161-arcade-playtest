@@ -1,0 +1,194 @@
+{
+  "unique_threads": 40,
+  "eligible": 40,
+  "groups": {
+    "2048/A": {
+      "n": 5,
+      "total_mean": 25.4,
+      "dimensions": {
+        "engagement": 7.6,
+        "functionality": 9.8,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        26,
+        26,
+        24,
+        25,
+        26
+      ],
+      "independently_visible_zero": null,
+      "stops": {
+        "operation_goal": 5
+      },
+      "help": {
+        "only gameplay arrow keys delivered; no voluntary help scroll": 5
+      }
+    },
+    "2048/B": {
+      "n": 5,
+      "total_mean": 25.8,
+      "dimensions": {
+        "engagement": 7.8,
+        "functionality": 10,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        26,
+        26,
+        26,
+        26,
+        25
+      ],
+      "independently_visible_zero": null,
+      "stops": {
+        "operation_goal": 5
+      },
+      "help": {
+        "only gameplay arrow keys delivered; no voluntary help scroll": 5
+      }
+    },
+    "gem-match/A": {
+      "n": 5,
+      "total_mean": 25.2,
+      "dimensions": {
+        "engagement": 8,
+        "functionality": 9.4,
+        "willingness_to_continue": 7.8
+      },
+      "scores": [
+        26,
+        25,
+        26,
+        23,
+        26
+      ],
+      "independently_visible_zero": 5,
+      "stops": {
+        "visible_terminal": 5
+      },
+      "help": {
+        "not applicable": 5
+      }
+    },
+    "gem-match/B": {
+      "n": 5,
+      "total_mean": 25.6,
+      "dimensions": {
+        "engagement": 8,
+        "functionality": 9.6,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        26,
+        26,
+        25,
+        26,
+        25
+      ],
+      "independently_visible_zero": 5,
+      "stops": {
+        "visible_terminal": 5
+      },
+      "help": {
+        "not applicable": 5
+      }
+    },
+    "retroban/A": {
+      "n": 5,
+      "total_mean": 24,
+      "dimensions": {
+        "engagement": 7,
+        "functionality": 9,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "independently_visible_zero": null,
+      "stops": {
+        "operation_goal": 5
+      },
+      "help": {
+        "observed help content before first movement": 5
+      }
+    },
+    "retroban/B": {
+      "n": 5,
+      "total_mean": 24,
+      "dimensions": {
+        "engagement": 7,
+        "functionality": 9,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "independently_visible_zero": null,
+      "stops": {
+        "operation_goal": 5
+      },
+      "help": {
+        "observed help content before first movement": 5
+      }
+    },
+    "water-sort/A": {
+      "n": 5,
+      "total_mean": 23.6,
+      "dimensions": {
+        "engagement": 7,
+        "functionality": 8.6,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        23,
+        24,
+        23,
+        23,
+        25
+      ],
+      "independently_visible_zero": null,
+      "stops": {
+        "operation_goal": 5
+      },
+      "help": {
+        "not applicable": 5
+      }
+    },
+    "water-sort/B": {
+      "n": 5,
+      "total_mean": 23.4,
+      "dimensions": {
+        "engagement": 7,
+        "functionality": 8.4,
+        "willingness_to_continue": 8
+      },
+      "scores": [
+        23,
+        24,
+        23,
+        24,
+        23
+      ],
+      "independently_visible_zero": null,
+      "stops": {
+        "operation_goal": 5
+      },
+      "help": {
+        "not applicable": 5
+      }
+    }
+  },
+  "action_turns": 433,
+  "delivered_inputs": 845,
+  "saved_model_graded_images": 473,
+  "interruptions": 0
+}

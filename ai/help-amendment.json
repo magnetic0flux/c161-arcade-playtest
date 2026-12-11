@@ -1,0 +1,9 @@
+{
+  "parent_sha256": "edc893a40953062dba8a306f2eaf776d60a3041d425ec165043cd0144b64156d",
+  "timestamp": "2026-12-09T16:14:35.930523+00:00",
+  "games": {
+    "retroban": "Before your first movement attempt, open and read the game’s own help once: click to start, use H or the ? help control, inspect the resulting screenshot, then dismiss the help and play. Attempt at least eight intentional movement steps, or stop sooner if you complete the first level.",
+    "2048": "The original prompt remains in force. Review spontaneous help visibility from the actual screenshots and actions, with no prior hints."
+  },
+  "applies_to": "All ten Retroban trials before any started."
+}

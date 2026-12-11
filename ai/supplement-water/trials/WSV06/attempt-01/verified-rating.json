@@ -1,0 +1,23 @@
+{
+  "trial_id": "WSV06",
+  "game": "water-sort",
+  "version": "B",
+  "trial_number": 2,
+  "engagement": 7,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 25,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25ba0-6174-7e11-b3e8-06bfb4c77a9a",
+  "play_operations": 5,
+  "delivered_inputs": 11,
+  "distinct_screens": 12,
+  "seconds": 36.215,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "Selected tubes were clearly highlighted, and seeing completed tubes turn green made me want to finish sorting the red.",
+  "displayed_score": "5 moves used"
+}

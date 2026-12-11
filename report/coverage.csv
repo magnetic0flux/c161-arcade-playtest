@@ -1,0 +1,5 @@
+﻿game,humans_original,humans_modified,human_pairs,original_first,modified_first,order_adherent,ai_original,ai_modified,comparison_ready
+water-sort,6,6,6,3,3,True,5,5,True
+gem-match,6,6,6,3,3,True,5,5,True
+2048,6,6,6,3,3,True,5,5,True
+retroban,6,6,6,3,3,True,5,5,True

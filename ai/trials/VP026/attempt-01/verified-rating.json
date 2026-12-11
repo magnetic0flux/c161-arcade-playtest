@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP026",
+  "game": "water-sort",
+  "version": "A",
+  "trial_number": 4,
+  "engagement": 7,
+  "functionality": 8,
+  "willingness_to_continue": 8,
+  "total": 23,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b95-f346-72e0-aee6-ef7139b17684",
+  "play_operations": 5,
+  "delivered_inputs": 11,
+  "distinct_screens": 4,
+  "seconds": 12.081,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The two-click pours were easy to use, and the distinct color layers made it satisfying to see the tubes fill with matching colors.",
+  "displayed_score": "5 moves taken"
+}

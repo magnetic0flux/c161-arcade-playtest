@@ -1,0 +1,23 @@
+{
+  "trial_id": "ADV02",
+  "game": "2048",
+  "version": "B",
+  "trial_number": 4,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b99-a24b-79a0-97b3-8babb051b078",
+  "play_operations": 8,
+  "delivered_inputs": 10,
+  "distinct_screens": 11,
+  "seconds": 42.089,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The arrow keys responded reliably, and seeing the score rise immediately after a merge made me want to set up the next one.",
+  "displayed_score": "24"
+}

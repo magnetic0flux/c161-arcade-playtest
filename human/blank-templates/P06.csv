@@ -1,0 +1,9 @@
+participant_id,game,version,assigned_sequence,assigned_order,actual_order,engagement,functionality,willingness_to_continue
+P06,2048,A,1,1,,,,
+P06,2048,B,2,2,,,,
+P06,water-sort,A,3,1,,,,
+P06,water-sort,B,4,2,,,,
+P06,retroban,A,5,1,,,,
+P06,retroban,B,6,2,,,,
+P06,gem-match,A,7,1,,,,
+P06,gem-match,B,8,2,,,,

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <base href="../../../../games/2048/B/">
+  <script src="tab-storage.js"></script>
+  <meta charset="utf-8">
+  <title>2048 · Hanazar</title>
+
+  <link href="style/main.css?v=2.8.0" rel="stylesheet" type="text/css">
+  <link rel="manifest" href="../../../study/games-zh/2048/B/manifest.json">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="meta/apple-touch-icon.png">
+  <link rel="apple-touch-icon-precomposed" href="apple-touch-icon-precomposed.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+  <meta name="HandheldFriendly" content="True">
+  <meta name="MobileOptimized" content="320">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<style>.score-container::before{content:"得分";}.best-container::before{content:"总最高分";}.moves-container::before{content:"步数";}.efficiency-container::before{content:"每步得分";}.timer-container::before{content:"游戏时间";}.best-moves-container::before{content:"通关步数";}</style></head>
+<body>
+  <main class="container">
+    <div class="heading">
+      <h1 class="title">2048<span class="hanazar-badge">by HANAZAR</span></h1>
+      <div class="scores-container">
+        <div class="score-container">0</div>
+        <div class="best-container" title="所有棋盘尺寸的最高分">0</div>
+        <div class="moves-container">0</div>
+        <div class="efficiency-container" title="平均每步得分">0</div>
+        <div class="timer-container" aria-label="实际游戏时间">00:00</div>
+        <div class="best-moves-container">—</div>
+      </div>
+    </div>
+
+    <div class="above-game">
+      <p class="game-intro">Hanazar Games 出品 · 合并数字，拼出 <strong>2048 方块！</strong></p>
+      <div class="game-actions">
+        <button type="button" class="undo-button undo-disabled" disabled>撤销（Z）</button>
+        <button type="button" class="ai-toggle" aria-pressed="false">观看 AI 演示</button>
+        <button type="button" class="restart-button">新游戏</button>
+        <div class="grid-size-selector">
+          <button type="button" class="grid-size-btn" data-size="3">3×3</button>
+          <button type="button" class="grid-size-btn active" data-size="4">4×4</button>
+          <button type="button" class="grid-size-btn" data-size="5">5×5</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-container" tabindex="0" role="region" aria-label="2048 棋盘。使用方向键移动。">
+      <div class="game-message" role="status" aria-live="polite">
+        <p></p>
+        <div class="lower">
+	        <button type="button" class="keep-playing-button">继续游戏</button>
+          <button type="button" class="retry-button">再试一次</button>
+        </div>
+      </div>
+
+      <div class="grid-container" aria-hidden="true">
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+        <div class="grid-row">
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+          <div class="grid-cell"></div>
+        </div>
+      </div>
+
+      <div class="tile-container">
+
+      </div>
+    </div>
+
+    <p class="game-explanation">
+      <strong class="important">玩法：</strong> 用<strong>方向键</strong>或在棋盘上<strong>滑动</strong>来移动方块。两个数字相同的方块相碰时，就会<strong>合并成一个！</strong>
+    </p>
+    <hr>
+    <p>
+    <strong class="important">说明：</strong>本游戏由 <strong>Hanazar Games</strong>出品，原作者为 <a href="http://gabrielecirulli.com" target="_blank" rel="noopener noreferrer">Gabriele Cirulli.</a> 本作基于<a href="https://itunes.apple.com/us/app/1024!/id823499224" target="_blank" rel="noopener noreferrer">1024 by Veewo Studio</a> ，玩法理念类似于 <a href="http://asherv.com/threes/" target="_blank" rel="noopener noreferrer">Threes by Asher Vollmer.</a>
+    </p>
+    <hr>
+    <p class="brand-credit">
+      <strong>🎮 HANAZAR GAMES 🎮</strong> · 打造长久耐玩的数字体验。
+    </p>
+    <div class="daily-challenge-bar">
+      <span class="daily-label">📅 今日最高分</span>
+      <span class="daily-score" id="daily-score">今日最高分：0</span>
+    </div>
+    <div class="release-notes">
+      <div class="release-current">
+        <span class="release-label">当前公告</span>
+        <strong>Hanazar 2048 v2.8.0 — 稳定性与无障碍</strong>
+        <span>改进了离线更新停滞时的启动速度、缓存升级和服务中断后的恢复。每日得分与存档导出更准确，存储错误提示更清晰，键盘和面板更易使用。音效、音乐和动画仍为关闭状态。</span>
+      </div>
+      <details class="release-history">
+        <summary>历史公告</summary>
+        <p><strong>Hanazar 2048 v2.7 — 玩法与界面修复</strong> 改善了撤销和存档、棋盘自适应布局、主题可读性和控件无障碍，修正了每日得分与终局统计。音效、音乐和动画仍为关闭状态。</p>
+        <p><strong>Hanazar 2048 v2.6</strong> 为保持游戏稳定，移除了动画、音效、音乐、触觉反馈、粒子效果、弹窗和启动画面延时。</p>
+        <p><strong>Hanazar 2048 v2.5</strong> 统一了网格和方块图层的起点，改进了动态尺寸调整，避免方块移出游戏区域。</p>
+        <p><strong>Hanazar 2048 v2.4</strong> 修复了方块过大、网格尺寸不随窗口调整、脚本未更新，以及三种棋盘尺寸下的对齐问题。</p>
+        <p><strong>Hanazar 2048 v2.3</strong> 修复了计时器启动错误、浏览器扩展协议下的离线服务崩溃、脚本缓存过期和移动端页面配置警告。</p>
+        <p><strong>Hanazar 2048 v2.2</strong> 改善了音乐与音效的同步、移动端控件布局、排行榜可读性、面板关闭和离线资源处理。</p>
+        <p><strong>Hanazar 2048 v2.1</strong> 修复了启动、AI 快捷键、网格尺寸、存档重置、离线缓存和面板稳定性方面的问题。</p>
+        <p><strong>Hanazar 2048 v2.0</strong> 新增了成就、统计、排行榜、每日挑战、AI 演示、音乐、表情方块、可安装的网页应用以及更多操作选项。</p>
+      </details>
+    </div>
+    <div class="settings-bar">
+      <button type="button" class="theme-toggle" id="theme-toggle" title="切换主题">🌙 主题</button>
+      <button type="button" class="emoji-toggle" id="emoji-toggle" title="切换表情方块">😀 表情方块</button>
+      <button type="button" class="share-button" id="share-button" title="复制分数">📋 分享</button>
+      <button type="button" class="achievements-toggle" id="achievements-toggle" title="查看成就">🏅 成就</button>
+      <button type="button" class="stats-toggle" id="stats-toggle" title="查看累计统计">📈 统计</button>
+      <button type="button" class="leaderboard-toggle" id="leaderboard-toggle" title="查看最高分排名">🏆 前十名</button>
+      <button type="button" class="export-toggle" id="export-toggle" title="导出存档">💾 导出</button>
+      <button type="button" class="import-toggle" id="import-toggle" title="导入存档">📂 导入</button>
+      <button type="button" class="reset-toggle" id="reset-toggle" title="重置全部存档">🗑 重置</button>
+    </div>
+    <p id="ui-status" class="ui-status" role="status" aria-live="polite"></p>
+    <div class="game-stats"></div>
+    <div class="achievements-panel" id="achievements-panel" role="dialog" aria-modal="true" aria-label="Achievements" aria-hidden="true">
+      <div class="achievements-header">
+        <span class="achievements-title">🏅 成就</span>
+        <button type="button" class="achievements-close" id="achievements-close" aria-label="关闭成就面板">✕</button>
+      </div>
+      <div class="achievements-list" id="achievements-list"></div>
+    </div>
+    <div class="stats-panel" id="stats-panel" role="dialog" aria-modal="true" aria-label="累计统计" aria-hidden="true"></div>
+    <div class="leaderboard-panel" id="leaderboard-panel" role="dialog" aria-modal="true" aria-label="前十名得分" aria-hidden="true"></div>
+    <div class="shortcuts-hint">
+      <span>←↑↓→</span> 移动 &nbsp;|&nbsp; <span>Z</span> 撤销 &nbsp;|&nbsp; <span>R</span> 重开 &nbsp;|&nbsp; <span>A</span> AI 演示 &nbsp;|&nbsp; <span>N</span> 新游戏
+    </div>
+    <p class="version-tag">Hanazar 2048 v2.8.0 — Hanazar Games 用 💜 制作</p>
+  </main>
+
+  <div id="panel-overlay" class="achievements-overlay" hidden></div>
+  <noscript>请启用 JavaScript 以运行此游戏。</noscript>
+
+  <script src="../../../study/games-zh/2048/bootstrap-zh.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP040",
+  "game": "gem-match",
+  "version": "A",
+  "trial_number": 4,
+  "engagement": 8,
+  "functionality": 8,
+  "willingness_to_continue": 7,
+  "total": 23,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b9a-06bc-7e81-a2c6-37e42f81ec53",
+  "play_operations": 49,
+  "delivered_inputs": 99,
+  "distinct_screens": 52,
+  "seconds": 236.985,
+  "reason_for_stopping": "visible_terminal",
+  "remaining_moves": "0",
+  "last_readable_moves": 0,
+  "visible_terminal": true,
+  "experience": "Cascades made lining up matches rewarding, but on my first board I couldn't find another match with 12 moves left and had to restart.",
+  "displayed_score": "3000"
+}

@@ -1,0 +1,23 @@
+{
+  "trial_id": "ADV10",
+  "game": "2048",
+  "version": "B",
+  "trial_number": 3,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b9c-cbde-7310-8b18-38a3b9076a61",
+  "play_operations": 8,
+  "delivered_inputs": 10,
+  "distinct_screens": 11,
+  "seconds": 31.747,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "Pressing left merged two 4s into an orange 8 and immediately raised the score, making me want to set up another merge.",
+  "displayed_score": "20"
+}

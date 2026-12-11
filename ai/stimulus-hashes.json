@@ -1,0 +1,34 @@
+{
+  "2048/A": [
+    "790d491522c62a9d62cc87b720b72eb364fdb322c451433dbfd16227026d613f",
+    42
+  ],
+  "2048/B": [
+    "dd85f4084ce167425612d47393941089fe9b4baec77358fa4a988f6eb6493a25",
+    42
+  ],
+  "water-sort/A": [
+    "401a8029e69dcbc42a4ef8222fa17be52cc47310e2c21c58286948246568b9e7",
+    4
+  ],
+  "water-sort/B": [
+    "bf12c6704b8dca8627a5531ba01e290caa9045268f10ad9dde9de030a18f0135",
+    4
+  ],
+  "gem-match/A": [
+    "c09904c59913e79bd379595a51330091efa05588a665df6e6704b9ed967644fb",
+    5
+  ],
+  "gem-match/B": [
+    "b2a8d00faab677d995fcdd23209d676e58f9124c489cd61ad171cea723469466",
+    5
+  ],
+  "retroban/A": [
+    "dd8f89bcd88c22f5796e07e15b3d9932cbf6045e0da8bdbe7c3772a93b9de9f0",
+    383
+  ],
+  "retroban/B": [
+    "5ed9972545b716818c19bc3277ccff2f73cd0bd328a6317db219a45f86123d53",
+    383
+  ]
+}

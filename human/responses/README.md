@@ -1,0 +1,1 @@
+Place the six anonymous ratings CSVs downloaded by participants here, keeping one current export per participant code. An empty directory of responses means no human data have been collected. Keep names and the private ID key outside this folder.

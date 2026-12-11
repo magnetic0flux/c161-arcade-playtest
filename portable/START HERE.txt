@@ -1,0 +1,15 @@
+MINI-GAME PLAYTEST
+
+The quickest way to play is to open the web link in your personal invitation on a desktop or laptop. Use the same browser for all eight versions. Your participant ID is P01, P02, P03, P04, P05 or P06.
+
+For offline use, extract the whole ZIP first. If your computer has Python 3, double-click “Start Windows.cmd” on Windows. On macOS or Linux, open a terminal in the extracted folder and run:
+
+  python3 start_playtest.py
+
+Windows also supports:
+
+  py -3 start_playtest.py
+
+The local launcher opens your browser and displays its address. Leave the terminal open, enter the ID from your invitation and follow the sequence. Return to the study tab to rate each version. At the end, click the CSV download control and send the downloaded file privately to the person who invited you.
+
+If you take a break, use the same address, browser and device, or save the on-page backup. A different server port or switching between the website and the offline copy may require restoring your backup. Only share your full name privately with the organizer.

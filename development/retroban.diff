@@ -1,0 +1,12 @@
+--- original/index.html
++++ modified/index.html
+@@ -175,7 +175,6 @@
+             <div>
+                 <h2>How to play</h2>
+-                <p>Push the boxes onto the goals to win. The fewer moves, the better.</p>
+-                <p>Use the arrow keys to move the player. On mobile devices tap a field in the direction you want the
+-                    player to move to.</p>
++                <p>Finish the level by placing one box on each goal. A box moves only when you push it. You cannot pull a box or push two boxes at once.</p>
++                <p>Use an arrow key, or tap a space in the direction you want to move. To push a box, stand behind it and move toward it. The space beyond the box must be clear.</p>
+                 <p><strong>R</strong>: Restart level.</p>
+                 <p><strong>U</strong> or <strong>Z</strong>: Undo last step.</p>

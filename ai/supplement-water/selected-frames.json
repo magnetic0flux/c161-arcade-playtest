@@ -1,0 +1,852 @@
+[
+  {
+    "trial": "WSV01",
+    "version": "A",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 0,
+      "frame-003.png": 0,
+      "frame-004.png": 0,
+      "frame-005.png": 0,
+      "frame-006.png": 0,
+      "frame-007.png": 0,
+      "frame-008.png": 0,
+      "frame-009.png": 0,
+      "frame-010.png": 0,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          480,
+          414
+        ],
+        "observed": "frame-002.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          414
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          414
+        ],
+        "observed": "frame-004.png",
+        "gold": 0,
+        "destination_xy": [
+          480,
+          414
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          316,
+          414
+        ],
+        "observed": "frame-006.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          414
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          316,
+          414
+        ],
+        "observed": "frame-008.png",
+        "gold": 0,
+        "destination_xy": [
+          398,
+          414
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          316,
+          414
+        ],
+        "observed": "frame-010.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          414
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV02",
+    "version": "B",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 3504,
+      "frame-003.png": 0,
+      "frame-004.png": 3504,
+      "frame-005.png": 0,
+      "frame-006.png": 3504,
+      "frame-007.png": 0,
+      "frame-008.png": 3504,
+      "frame-009.png": 0,
+      "frame-010.png": 3504,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          480,
+          410
+        ],
+        "observed": "frame-002.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-004.png",
+        "gold": 3504,
+        "destination_xy": [
+          644,
+          410
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          480,
+          410
+        ],
+        "observed": "frame-006.png",
+        "gold": 3504,
+        "destination_xy": [
+          644,
+          410
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-008.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          316,
+          410
+        ],
+        "observed": "frame-010.png",
+        "gold": 3504,
+        "destination_xy": [
+          398,
+          410
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV03",
+    "version": "B",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 3504,
+      "frame-003.png": 0,
+      "frame-004.png": 3504,
+      "frame-005.png": 0,
+      "frame-006.png": 3504,
+      "frame-007.png": 0,
+      "frame-008.png": 3504,
+      "frame-009.png": 0,
+      "frame-010.png": 3504,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          480,
+          403
+        ],
+        "observed": "frame-002.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-004.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          480,
+          446
+        ],
+        "observed": "frame-006.png",
+        "gold": 3504,
+        "destination_xy": [
+          398,
+          410
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          316,
+          410
+        ],
+        "observed": "frame-008.png",
+        "gold": 3504,
+        "destination_xy": [
+          480,
+          410
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          316,
+          382
+        ],
+        "observed": "frame-010.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV04",
+    "version": "A",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 0,
+      "frame-003.png": 0,
+      "frame-004.png": 0,
+      "frame-005.png": 0,
+      "frame-006.png": 0,
+      "frame-007.png": 0,
+      "frame-008.png": 0,
+      "frame-009.png": 0,
+      "frame-010.png": 0,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          316,
+          410
+        ],
+        "observed": "frame-002.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-004.png",
+        "gold": 0,
+        "destination_xy": [
+          316,
+          410
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-006.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          480,
+          410
+        ],
+        "observed": "frame-008.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          480,
+          410
+        ],
+        "observed": "frame-010.png",
+        "gold": 0,
+        "destination_xy": [
+          398,
+          410
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV05",
+    "version": "B",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 3504,
+      "frame-003.png": 0,
+      "frame-004.png": 3504,
+      "frame-005.png": 0,
+      "frame-006.png": 3504,
+      "frame-007.png": 0,
+      "frame-008.png": 3504,
+      "frame-009.png": 0,
+      "frame-010.png": 3504,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          480,
+          405
+        ],
+        "observed": "frame-002.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          405
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          405
+        ],
+        "observed": "frame-004.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          405
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          398,
+          405
+        ],
+        "observed": "frame-006.png",
+        "gold": 3504,
+        "destination_xy": [
+          480,
+          405
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          398,
+          405
+        ],
+        "observed": "frame-008.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          405
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          480,
+          405
+        ],
+        "observed": "frame-010.png",
+        "gold": 3504,
+        "destination_xy": [
+          644,
+          405
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV06",
+    "version": "B",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 3504,
+      "frame-003.png": 0,
+      "frame-004.png": 3504,
+      "frame-005.png": 0,
+      "frame-006.png": 3504,
+      "frame-007.png": 0,
+      "frame-008.png": 3504,
+      "frame-009.png": 0,
+      "frame-010.png": 3504,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          316,
+          410
+        ],
+        "observed": "frame-002.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-004.png",
+        "gold": 3504,
+        "destination_xy": [
+          316,
+          410
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          398,
+          410
+        ],
+        "observed": "frame-006.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          480,
+          410
+        ],
+        "observed": "frame-008.png",
+        "gold": 3504,
+        "destination_xy": [
+          398,
+          410
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          480,
+          410
+        ],
+        "observed": "frame-010.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          410
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV07",
+    "version": "A",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 0,
+      "frame-003.png": 0,
+      "frame-004.png": 0,
+      "frame-005.png": 0,
+      "frame-006.png": 0,
+      "frame-007.png": 0,
+      "frame-008.png": 0,
+      "frame-009.png": 0,
+      "frame-010.png": 0,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          398,
+          405
+        ],
+        "observed": "frame-002.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          405
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          480,
+          405
+        ],
+        "observed": "frame-004.png",
+        "gold": 0,
+        "destination_xy": [
+          398,
+          405
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          316,
+          403
+        ],
+        "observed": "frame-006.png",
+        "gold": 0,
+        "destination_xy": [
+          480,
+          405
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          316,
+          405
+        ],
+        "observed": "frame-008.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          405
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          480,
+          405
+        ],
+        "observed": "frame-010.png",
+        "gold": 0,
+        "destination_xy": [
+          316,
+          405
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV08",
+    "version": "A",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 0,
+      "frame-003.png": 0,
+      "frame-004.png": 0,
+      "frame-005.png": 0,
+      "frame-006.png": 0,
+      "frame-007.png": 0,
+      "frame-008.png": 0,
+      "frame-009.png": 0,
+      "frame-010.png": 0,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          480,
+          380
+        ],
+        "observed": "frame-002.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          380
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          316,
+          326
+        ],
+        "observed": "frame-004.png",
+        "gold": 0,
+        "destination_xy": [
+          644,
+          400
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          480,
+          442
+        ],
+        "observed": "frame-006.png",
+        "gold": 0,
+        "destination_xy": [
+          316,
+          405
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          398,
+          325
+        ],
+        "observed": "frame-008.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          441
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          398,
+          400
+        ],
+        "observed": "frame-010.png",
+        "gold": 0,
+        "destination_xy": [
+          480,
+          450
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV09",
+    "version": "B",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 3504,
+      "frame-003.png": 0,
+      "frame-004.png": 3504,
+      "frame-005.png": 0,
+      "frame-006.png": 3504,
+      "frame-007.png": 0,
+      "frame-008.png": 3504,
+      "frame-009.png": 0,
+      "frame-010.png": 3504,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          316,
+          400
+        ],
+        "observed": "frame-002.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          400
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          398,
+          400
+        ],
+        "observed": "frame-004.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          400
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          480,
+          400
+        ],
+        "observed": "frame-006.png",
+        "gold": 3504,
+        "destination_xy": [
+          316,
+          400
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          480,
+          400
+        ],
+        "observed": "frame-008.png",
+        "gold": 3504,
+        "destination_xy": [
+          398,
+          400
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          480,
+          400
+        ],
+        "observed": "frame-010.png",
+        "gold": 3504,
+        "destination_xy": [
+          562,
+          400
+        ]
+      }
+    ]
+  },
+  {
+    "trial": "WSV10",
+    "version": "A",
+    "frames": {
+      "frame-000.png": 0,
+      "frame-001.png": 0,
+      "frame-002.png": 0,
+      "frame-003.png": 0,
+      "frame-004.png": 0,
+      "frame-005.png": 0,
+      "frame-006.png": 0,
+      "frame-007.png": 0,
+      "frame-008.png": 0,
+      "frame-009.png": 0,
+      "frame-010.png": 0,
+      "final.png": 0
+    },
+    "pours": [
+      {
+        "before": "frame-001.png",
+        "source_xy": [
+          315,
+          409
+        ],
+        "observed": "frame-002.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          412
+        ]
+      },
+      {
+        "before": "frame-003.png",
+        "source_xy": [
+          397,
+          412
+        ],
+        "observed": "frame-004.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          412
+        ]
+      },
+      {
+        "before": "frame-005.png",
+        "source_xy": [
+          480,
+          412
+        ],
+        "observed": "frame-006.png",
+        "gold": 0,
+        "destination_xy": [
+          398,
+          412
+        ]
+      },
+      {
+        "before": "frame-007.png",
+        "source_xy": [
+          480,
+          412
+        ],
+        "observed": "frame-008.png",
+        "gold": 0,
+        "destination_xy": [
+          562,
+          412
+        ]
+      },
+      {
+        "before": "frame-009.png",
+        "source_xy": [
+          398,
+          412
+        ],
+        "observed": "frame-010.png",
+        "gold": 0,
+        "destination_xy": [
+          644,
+          412
+        ]
+      }
+    ]
+  }
+]

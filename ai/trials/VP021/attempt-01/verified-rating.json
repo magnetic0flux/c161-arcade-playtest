@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP021",
+  "game": "water-sort",
+  "version": "A",
+  "trial_number": 5,
+  "engagement": 7,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 25,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b95-f1a9-7cc0-8a0f-325d1a5bd3d9",
+  "play_operations": 5,
+  "delivered_inputs": 11,
+  "distinct_screens": 4,
+  "seconds": 12.027,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": true,
+  "experience": "The two-click pours worked every time, and the green outlines made it satisfying to see each color fully sorted.",
+  "displayed_score": "5 moves (new record)"
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <base href="../">
+  <title>Mini-game retest</title>
+  <link rel="stylesheet" href="study/study.css">
+  <script src="study/schedules.js" defer></script>
+  <script src="study/study.js?v=retest-1" defer></script>
+</head>
+<body>
+  <header><div><b>Mini-game retest</b><span id="badge">STATS C161</span></div></header>
+  <main id="study" data-retest>
+    <template id="retest-enrollment">
+      <h1>Your mini-game retest</h1>
+      <p id="retest-games"></p>
+      <p>Use a computer with a keyboard. Return to this page after each play to rate it, then download the retest CSV.</p>
+      <form id="enrol">
+        <label><input id="eligible" type="checkbox" required>I am the participant invited to use this retest link.</label>
+        <label><input id="consent" type="checkbox" required>I agree to share my retest ratings with the student for this course project.</label>
+        <button>Start my retest</button>
+      </form>
+      <p>You may stop at any time.</p>
+    </template>
+    <p>Loading your assigned retest…</p>
+  </main>
+  <noscript>Enable JavaScript and reload this page to open your retest.</noscript>
+</body>
+</html>

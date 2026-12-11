@@ -1,0 +1,23 @@
+{
+  "trial_id": "ADV01",
+  "game": "2048",
+  "version": "A",
+  "trial_number": 3,
+  "engagement": 8,
+  "functionality": 9,
+  "willingness_to_continue": 8,
+  "total": 25,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b99-a1be-73a2-8291-4ba292048781",
+  "play_operations": 8,
+  "delivered_inputs": 10,
+  "distinct_screens": 11,
+  "seconds": 42.318,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The arrow keys worked consistently, and seeing two 4 tiles merge into an 8 made me want to set up another merge.",
+  "displayed_score": "24"
+}

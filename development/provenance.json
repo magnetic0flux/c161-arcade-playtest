@@ -1,0 +1,51 @@
+{
+  "water-sort": {
+    "repository": "https://github.com/mashukui/web-games",
+    "commit": "b718ed3c2b92aea243023a7cd07668481584027f",
+    "license": "MIT repository license; embedded asset notices retained",
+    "files_per_variant": 4,
+    "original": "A",
+    "modified": "B",
+    "different_files": [
+      "index.html"
+    ],
+    "pair_treatment_patch_sha256": "81ec7f39099029482bbd78f24d04def8015e960549004c990618a6ae743f31e8"
+  },
+  "gem-match": {
+    "repository": "https://github.com/gamelabz/html5-game-match-3",
+    "commit": "54013e77223fa7a2f426a1c08253382899630f0d",
+    "license": "MIT repository license; embedded asset notices retained",
+    "files_per_variant": 5,
+    "original": "B",
+    "modified": "A",
+    "different_files": [
+      "game.js",
+      "index.html"
+    ],
+    "pair_treatment_patch_sha256": "4743f3224b98bae175d5caa2addd5cb599b74af54b00046df9945c52b6a44208"
+  },
+  "2048": {
+    "repository": "https://github.com/Hanazar-Games/2048-Original",
+    "commit": "d5623620faa81a7f11dc92fa1dca235a64e96063",
+    "license": "MIT repository license; embedded asset notices retained",
+    "files_per_variant": 43,
+    "original": "B",
+    "modified": "A",
+    "different_files": [
+      "index.html"
+    ],
+    "pair_treatment_patch_sha256": "e6a40b8b33afca733092147bc2b043a0cd8d8aaa30fc94af9f652ad1b00c205b"
+  },
+  "retroban": {
+    "repository": "https://github.com/607011/Retroban",
+    "commit": "4769498c5a939304983255149391743d5e8b68db",
+    "license": "MIT repository license; embedded asset notices retained",
+    "files_per_variant": 383,
+    "original": "A",
+    "modified": "B",
+    "different_files": [
+      "index.html"
+    ],
+    "pair_treatment_patch_sha256": "9f1d1ef39d4114ef4f720f397a6cdaf736d974272762240cfdd9eb2bf7bc1eee"
+  }
+}

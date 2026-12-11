@@ -1,0 +1,426 @@
+{
+  "group": "primary Water Sort only",
+  "target_rgb": [
+    255,
+    225,
+    115
+  ],
+  "color_tolerance": "maximum absolute per-channel deviation of 8",
+  "coverage": "All submitted decision screenshots and the final screenshot were checked against their logged full-file SHA-256 and the set of PNGs in each session.",
+  "method": "Used primary protocol for trial IDs, image and log digests, physical input-only records and the rendering source. Rating answers and decision prose were excluded.",
+  "aggregates": {
+    "A": {
+      "trials": 5,
+      "decisions": 15,
+      "final_images": 5,
+      "hash_verified": 20,
+      "any_exact_gold": 0,
+      "any_near_gold": 0,
+      "paired_pour_attempts": 25
+    },
+    "B": {
+      "trials": 5,
+      "decisions": 15,
+      "final_images": 5,
+      "hash_verified": 20,
+      "any_exact_gold": 0,
+      "any_near_gold": 0,
+      "paired_pour_attempts": 25
+    }
+  },
+  "known_selected_developer_screenshots": {
+    "A": {
+      "exact_pixels": 0,
+      "within_8_per_channel": 0
+    },
+    "B": {
+      "exact_pixels": 3503,
+      "within_8_per_channel": 3509
+    }
+  },
+  "trials": [
+    {
+      "id": "VP001",
+      "letter": "A",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP003",
+      "letter": "B",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP007",
+      "letter": "A",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP019",
+      "letter": "B",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP020",
+      "letter": "B",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP021",
+      "letter": "A",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP026",
+      "letter": "A",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP029",
+      "letter": "A",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP033",
+      "letter": "B",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    },
+    {
+      "id": "VP036",
+      "letter": "B",
+      "hash_verified_frames": 4,
+      "paired_pour_attempts": 5,
+      "frames": {
+        "frame-000.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "start button": 1
+          }
+        },
+        "frame-001.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 4
+          }
+        },
+        "frame-002.png": {
+          "stage": "decision",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {
+            "two distinct tube clicks": 1
+          }
+        },
+        "final.png": {
+          "stage": "final",
+          "exact_pixels": 0,
+          "within_8_per_channel": 0,
+          "operation_shapes": {}
+        }
+      }
+    }
+  ],
+  "timing": "Both conditions ran the same loop. Each model chose up to four operations in one answer. The runner delivered the inputs belonging to each operation, waiting 160 ms after each click, without an intermediate image. It waited a further 380 ms after the batch before the next capture. In all ten sessions the displayed sequence was start dialog, board before any pours, board after four paired attempts, final board after one more paired attempt.",
+  "visual_spot_check": "All four successive frames for VP001 (A) and VP003 (B) were inspected visually; the first displayed Start, followed by three board states. The sample contact sheet is water-exposure-sample.png.",
+  "interpretation": "No model in primary B received a frame displaying the gold selection outline. All 25 B pour attempts were submitted as paired tube clicks without a view between them. The modified outline exists and was measured in an independent developer screenshot captured after one source click. These observations do not determine whether a person watching continuous play saw it or how the model would react if shown it."
+}

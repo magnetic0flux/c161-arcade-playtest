@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP031",
+  "game": "retroban",
+  "version": "A",
+  "trial_number": 1,
+  "engagement": 7,
+  "functionality": 9,
+  "willingness_to_continue": 8,
+  "total": 24,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b99-4426-72d2-811a-bafb3e96e197",
+  "play_operations": 8,
+  "delivered_inputs": 11,
+  "distinct_screens": 5,
+  "seconds": 30.309,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The arrow keys moved the player one square at a time, and the bright green goals made it easy to plan where to push the boxes.",
+  "displayed_score": "8 (moves taken)"
+}

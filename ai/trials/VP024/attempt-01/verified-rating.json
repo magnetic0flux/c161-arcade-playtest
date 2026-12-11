@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP024",
+  "game": "gem-match",
+  "version": "B",
+  "trial_number": 1,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b98-1d98-7950-8c69-a39c33e995ea",
+  "play_operations": 20,
+  "delivered_inputs": 40,
+  "distinct_screens": 22,
+  "seconds": 109.546,
+  "reason_for_stopping": "visible_terminal",
+  "remaining_moves": "0",
+  "last_readable_moves": 0,
+  "visible_terminal": true,
+  "experience": "The two-click swaps worked reliably, and watching cascades boost the score made me want to keep matching.",
+  "displayed_score": "1480"
+}

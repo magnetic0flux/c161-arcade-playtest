@@ -1,0 +1,264 @@
+{
+  "model": "gpt-6.2-sol",
+  "auth": "ChatGPT subscription via local Codex app-server; no API key",
+  "game_goals": {
+    "water-sort": "Attempt at least five intentional pours, or stop sooner if you reach the end of a level. Selecting a source alone is not a completed pour attempt. If the game takes separate source and destination clicks, group them as one operation or mark a selection by itself as setup.",
+    "2048": "Attempt at least eight directional tile moves, or stop sooner if the game ends.",
+    "retroban": "Attempt at least eight intentional movement steps, or stop sooner if you complete the first level.",
+    "gem-match": "Play one complete round if you can. The session ends when the round naturally ends or after 12 minutes of playing, including observation and thinking. Try to make purposeful matches. Read the remaining moves if a number is plainly visible.",
+    "practice": "Click the visible round target twice. Stop at the completion screen."
+  },
+  "neutral_player_instruction": "You are a player in a browser-game usability session. Your only source of information is the supplied game screenshot, your own previous screenshots, and your own previous actions in this session. Never use tools, files, the internet, other players or prior sessions. Select your own mouse/keyboard inputs as if playing. The research operator only performs the inputs you request. Give only the requested JSON. Do not give private deliberations.",
+  "play_prompt_template": "You are playing one browser game. The image is the current viewport, 960 pixels wide by 960 high. Coordinates are integers measured from the top-left of that image. {goal} Choose actions from what is visible. You may issue up to four intentional operations, each with up to four inputs. For each operation give kind=play for a single intended game move or attempt; use kind=interface for menus, selecting a starting point alone, or scrolling. Use a click or drag, arrow/WASD/space/enter keys, or scroll. Use drag for a swipe if appropriate. A click has a starting coordinate only. If the board changes unpredictably, inspect a fresh screen before deciding what to do next. Report only a short literal observation. Set terminal=true only if the current image visibly shows the required level/round completion or end. If finished, request no inputs. Use remaining_moves=-1 when the display does not explicitly give the number. Use 0 for unused coordinate fields and an empty string for unused keys.",
+  "rating_prompt": "Your play period has ended. Thinking only about what you personally experienced in this game, rate each item with one integer 1 through 10. How engaging was this version? (1 Not at all engaging; 10 Extremely engaging.) How well did this version function while you played? (1 Very poorly; 10 Extremely well. Think about controls, feedback and problems you actually encountered.) How willing would you be to keep playing this version? (1 Not at all willing; 10 Extremely willing.) In one sentence mention a visible feature or interaction that informed your ratings. Record the displayed score or remaining moves if clearly visible, otherwise use unknown. Indicate whether this final image visibly shows the end of the required round or level.",
+  "isolation": "New ephemeral thread, blank directory, no inherited instruction sources, no model tools; new Chrome session and fresh browser context per trial. No assignment labels or other plays sent to models.",
+  "limits": "No selective rating retries. Preserve an interruption with cause. The earliest complete interaction meeting protocol is counted. Browser startup failures are technical attempts.",
+  "unit": "One model conversation and isolated play session per rating. All 40 run the same model; no claim to represent 40 humans or 40 model architectures.",
+  "rows": [
+    {
+      "game": "water-sort",
+      "version": "A",
+      "trial_number": 3,
+      "trial_id": "VP001"
+    },
+    {
+      "game": "retroban",
+      "version": "B",
+      "trial_number": 2,
+      "trial_id": "VP002"
+    },
+    {
+      "game": "water-sort",
+      "version": "B",
+      "trial_number": 2,
+      "trial_id": "VP003"
+    },
+    {
+      "game": "retroban",
+      "version": "A",
+      "trial_number": 3,
+      "trial_id": "VP004"
+    },
+    {
+      "game": "2048",
+      "version": "B",
+      "trial_number": 1,
+      "trial_id": "VP005"
+    },
+    {
+      "game": "2048",
+      "version": "A",
+      "trial_number": 3,
+      "trial_id": "VP006"
+    },
+    {
+      "game": "water-sort",
+      "version": "A",
+      "trial_number": 2,
+      "trial_id": "VP007"
+    },
+    {
+      "game": "2048",
+      "version": "B",
+      "trial_number": 5,
+      "trial_id": "VP008"
+    },
+    {
+      "game": "2048",
+      "version": "A",
+      "trial_number": 1,
+      "trial_id": "VP009"
+    },
+    {
+      "game": "gem-match",
+      "version": "A",
+      "trial_number": 3,
+      "trial_id": "VP010"
+    },
+    {
+      "game": "gem-match",
+      "version": "A",
+      "trial_number": 2,
+      "trial_id": "VP011"
+    },
+    {
+      "game": "retroban",
+      "version": "A",
+      "trial_number": 2,
+      "trial_id": "VP012"
+    },
+    {
+      "game": "gem-match",
+      "version": "B",
+      "trial_number": 2,
+      "trial_id": "VP013"
+    },
+    {
+      "game": "gem-match",
+      "version": "B",
+      "trial_number": 5,
+      "trial_id": "VP014"
+    },
+    {
+      "game": "retroban",
+      "version": "B",
+      "trial_number": 3,
+      "trial_id": "VP015"
+    },
+    {
+      "game": "2048",
+      "version": "B",
+      "trial_number": 4,
+      "trial_id": "VP016"
+    },
+    {
+      "game": "gem-match",
+      "version": "A",
+      "trial_number": 5,
+      "trial_id": "VP017"
+    },
+    {
+      "game": "gem-match",
+      "version": "A",
+      "trial_number": 1,
+      "trial_id": "VP018"
+    },
+    {
+      "game": "water-sort",
+      "version": "B",
+      "trial_number": 5,
+      "trial_id": "VP019"
+    },
+    {
+      "game": "water-sort",
+      "version": "B",
+      "trial_number": 3,
+      "trial_id": "VP020"
+    },
+    {
+      "game": "water-sort",
+      "version": "A",
+      "trial_number": 5,
+      "trial_id": "VP021"
+    },
+    {
+      "game": "gem-match",
+      "version": "B",
+      "trial_number": 3,
+      "trial_id": "VP022"
+    },
+    {
+      "game": "retroban",
+      "version": "A",
+      "trial_number": 5,
+      "trial_id": "VP023"
+    },
+    {
+      "game": "gem-match",
+      "version": "B",
+      "trial_number": 1,
+      "trial_id": "VP024"
+    },
+    {
+      "game": "2048",
+      "version": "A",
+      "trial_number": 4,
+      "trial_id": "VP025"
+    },
+    {
+      "game": "water-sort",
+      "version": "A",
+      "trial_number": 4,
+      "trial_id": "VP026"
+    },
+    {
+      "game": "2048",
+      "version": "B",
+      "trial_number": 3,
+      "trial_id": "VP027"
+    },
+    {
+      "game": "gem-match",
+      "version": "B",
+      "trial_number": 4,
+      "trial_id": "VP028"
+    },
+    {
+      "game": "water-sort",
+      "version": "A",
+      "trial_number": 1,
+      "trial_id": "VP029"
+    },
+    {
+      "game": "2048",
+      "version": "A",
+      "trial_number": 2,
+      "trial_id": "VP030"
+    },
+    {
+      "game": "retroban",
+      "version": "A",
+      "trial_number": 1,
+      "trial_id": "VP031"
+    },
+    {
+      "game": "2048",
+      "version": "B",
+      "trial_number": 2,
+      "trial_id": "VP032"
+    },
+    {
+      "game": "water-sort",
+      "version": "B",
+      "trial_number": 1,
+      "trial_id": "VP033"
+    },
+    {
+      "game": "retroban",
+      "version": "B",
+      "trial_number": 5,
+      "trial_id": "VP034"
+    },
+    {
+      "game": "2048",
+      "version": "A",
+      "trial_number": 5,
+      "trial_id": "VP035"
+    },
+    {
+      "game": "water-sort",
+      "version": "B",
+      "trial_number": 4,
+      "trial_id": "VP036"
+    },
+    {
+      "game": "retroban",
+      "version": "B",
+      "trial_number": 4,
+      "trial_id": "VP037"
+    },
+    {
+      "game": "retroban",
+      "version": "B",
+      "trial_number": 1,
+      "trial_id": "VP038"
+    },
+    {
+      "game": "retroban",
+      "version": "A",
+      "trial_number": 4,
+      "trial_id": "VP039"
+    },
+    {
+      "game": "gem-match",
+      "version": "A",
+      "trial_number": 4,
+      "trial_id": "VP040"
+    }
+  ],
+  "viewport": [
+    960,
+    960
+  ],
+  "pre_collection_decision": "Use a square viewport so grids remain visible with less scrolling. Practice used a 960x760 viewport and is excluded."
+}

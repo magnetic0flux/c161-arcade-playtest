@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP009",
+  "game": "2048",
+  "version": "A",
+  "trial_number": 1,
+  "engagement": 8,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 26,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b95-782b-7782-895b-d2a87d8745a2",
+  "play_operations": 8,
+  "delivered_inputs": 8,
+  "distinct_screens": 9,
+  "seconds": 24.663,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "Pressing Right merged two 8s into a 16 and raised the score from 24 to 40, making the move feel rewarding.",
+  "displayed_score": "40"
+}

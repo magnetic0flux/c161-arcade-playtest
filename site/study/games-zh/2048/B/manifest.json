@@ -1,0 +1,28 @@
+{
+  "name": "Hanazar 2048",
+  "short_name": "2048",
+  "description": "2048 Original by Hanazar Games — A timeless puzzle experience",
+  "start_url": "./",
+  "display": "standalone",
+  "scope": "./",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "icons": [
+    {
+      "src": "../../../../games/2048/B/meta/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../../../../games/2048/B/meta/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": [
+    "games",
+    "puzzle"
+  ],
+  "lang": "zh-CN",
+  "id": "./"
+}

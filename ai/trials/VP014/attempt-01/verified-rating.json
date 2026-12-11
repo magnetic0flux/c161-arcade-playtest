@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP014",
+  "game": "gem-match",
+  "version": "B",
+  "trial_number": 5,
+  "engagement": 8,
+  "functionality": 9,
+  "willingness_to_continue": 8,
+  "total": 25,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b97-4896-7341-baed-4ed1cdbb96d3",
+  "play_operations": 21,
+  "delivered_inputs": 42,
+  "distinct_screens": 23,
+  "seconds": 114.837,
+  "reason_for_stopping": "visible_terminal",
+  "remaining_moves": "0",
+  "last_readable_moves": 0,
+  "visible_terminal": true,
+  "experience": "Cascades made planning swaps satisfying, and the clear “No match” message let me know when a swap didn’t count.",
+  "displayed_score": "1280"
+}

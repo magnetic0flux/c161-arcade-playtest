@@ -1,0 +1,12 @@
+Hi! I’m running a UCLA statistics class playtest. Would you like to try two versions of four short games and tell me what you thought? I need players who have never played either study version of any of these four specific games. If you have already played one, please let me know before starting.
+
+Your personal link: https://magnetic0flux.github.io/c161-arcade-playtest/?p=P02
+Your participant code: P02
+
+Please use a computer with a keyboard, open your link directly in a browser, and follow the order on the page. Allow around 30–45 minutes. Play and rate each version before opening the next one. You can take a break between versions or stop at any point. If a game doesn’t work, you can mark that version unscored.
+
+At the end, click Download ratings CSV and send me the file privately, along with your full name in a separate message for the instructor’s private course form. Your name is not entered on the playtest page. The ratings stay in your browser until you download and send them.
+
+If the website is unavailable, use the shared offline ZIP: extract it completely, start its launcher, and enter P02. If you have already started on the website, first download a progress backup and restore it in the offline page.
+
+Thanks for your help!

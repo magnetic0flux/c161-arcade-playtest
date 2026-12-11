@@ -1,0 +1,23 @@
+{
+  "trial_id": "WSV03",
+  "game": "water-sort",
+  "version": "B",
+  "trial_number": 1,
+  "engagement": 7,
+  "functionality": 10,
+  "willingness_to_continue": 8,
+  "total": 25,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b9f-a9b8-7ff1-8ee6-bc474ae92a53",
+  "play_operations": 5,
+  "delivered_inputs": 11,
+  "distinct_screens": 12,
+  "seconds": 40.428,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The selected tube was easy to spot, and the green outline around the completed red tube made progress satisfying.",
+  "displayed_score": "unknown"
+}

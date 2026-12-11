@@ -1,0 +1,4 @@
+﻿participant_id,game,version,blind_label,actual_order,status,help_viewed,stop_reason,action_attempts,rating_source,engagement,functionality,willingness_to_continue,total
+P05,2048,modified,A,1,started,,,,participant_report_via_organizer,8,7,7,22
+P06,retroban,original,A,1,rated,yes,target_reached,76,browser_export,5,5,5,15
+P06,retroban,modified,B,2,rated,yes,target_reached,322,browser_export,3,3,3,9

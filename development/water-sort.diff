@@ -1,0 +1,9 @@
+--- original/index.html
++++ modified/index.html
+@@ -60,5 +60,5 @@
+     transition: transform .16s cubic-bezier(.3,.75,.4,1), border-color .16s;
+   }
+-  .tube.sel { transform: translateY(-10px); border-color: rgba(255,255,255,.6); }
++  .tube.sel { transform: translateY(-10px); border-color: #ffe173; outline: 4px solid #ffe173; outline-offset: 3px; }
+   .tube.done { border-color: rgba(120,235,160,.75); box-shadow: 0 0 0 2px rgba(120,235,160,.22); }
+   .tube.nope { animation: nope .3s ease; }

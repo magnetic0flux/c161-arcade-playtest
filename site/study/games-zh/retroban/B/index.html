@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <base href="../../../../games/retroban/B/">
+  <script src="tab-storage.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="经典推箱子的简约复古版本">
+    <meta name="keywords" content="game, recreational, puzzle, sokoban, retro, all ages">
+    <meta name="rating" content="safe for kids">
+    <meta name="author" content="Oliver Lau">
+    <meta name="copyright" content="Oliver Lau">
+    <meta name="robots" content="index,nofollow">
+    <meta name="google" content="nopagereadaloud">
+    <meta name="googlebot" content="notranslate">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Retroban">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="manifest" href="../../../study/games-zh/retroban/B/manifest.json" />
+    <link rel="icon" href="images/favicon.svg" />
+    <link rel="apple-touch-icon" href="images/favicon.svg" />
+    <link rel="icon" sizes="32x32" href="images/app-icon-32.png" />
+    <link rel="icon" sizes="48x48" href="images/app-icon-48.png" />
+    <link rel="icon" sizes="64x64" href="images/app-icon-64.png" />
+    <link rel="icon" sizes="96x96" href="images/app-icon-96.png" />
+    <link rel="icon" sizes="128x128" href="images/app-icon-128.png" />
+    <link rel="icon" sizes="192x192" href="images/app-icon-192.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="images/app-icon-120.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="images/app-icon-152.png" />
+    <link rel="apple-touch-icon" sizes="167x167" href="images/app-icon-167.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon-180.png" />
+    <link rel="preload" as="image" href="images/tileset-colors-8x8.png" />
+    <link rel="preload" as="audio" href="sounds/completed.mp3" />
+    <link rel="preload" as="audio" href="sounds/step.mp3" />
+    <link rel="preload" as="audio" href="sounds/push.mp3" />
+    <link rel="stylesheet" href="themes/default.css" />
+    <title>Retroban</title>
+    <style>
+        @font-face {
+            font-family: Commodore;
+            font-display: swap;
+            src:
+                url("fonts/C64_Pro_Mono-STYLE.eot") format("eot"),
+                url("fonts/C64_Pro_Mono-STYLE.otf") format("opentype"),
+                url("fonts/C64_Pro_Mono-STYLE.woff") format("woff"),
+                url("fonts/C64_Pro_Mono-STYLE.woff2") format("woff2"),
+                url("fonts/C64_Pro_Mono-STYLE.ttf") format("truetype");
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            touch-action: manipulation;
+            user-select: none;
+        }
+
+        html,
+        body {
+            font-family: Commodore, monospace;
+            font-size: clamp(18px, 2vw, 22px);
+            color: var(--fg-color);
+            background-color: var(--bg-color);
+            height: 100%;
+        }
+
+        main {
+            margin: 0 auto;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        dialog {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border: none;
+            padding: 1em;
+            background: var(--bg-color);
+            color: var(--fg-color);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border-width: calc(clamp(18px, 2vw, 22px) / 2);
+            border-color: var(--dark-color);
+            border-style: solid;
+            width: 100%;
+            overflow: auto;
+        }
+
+        dialog * {
+            user-select: text;
+        }
+
+        dialog>div {
+            margin: 0 auto;
+            width: fit-content;
+        }
+
+        dialog h2 {
+            font-size: 1.5rem;
+            margin: 0 0 1ex 0;
+        }
+
+        dialog h2:not(:first-child) {
+            margin-top: 2ex;
+        }
+
+        dialog p {
+            margin: 0 0 1ex 0;
+        }
+
+        dialog>p:last-child {
+            margin-top: 2ex;
+        }
+
+        dialog input {
+            font-family: Commodore, monospace;
+            font-size: 1rem;
+            padding: 1ex 0.5em;
+        }
+
+        dialog button {
+            font-family: Commodore, monospace;
+            font-weight: bold;
+            font-size: clamp(16px, 2vw, 24px);
+            padding: 1ex 1em;
+            background: var(--fg-color);
+            color: var(--bg-color);
+            border: none;
+            cursor: pointer;
+        }
+
+        dialog span.moves {
+            word-wrap: break-word;
+            overflow-wrap: anywhere;
+            word-break: break-all;
+            white-space: normal;
+        }
+
+        dialog::backdrop {
+            background: rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <sokoban-game></sokoban-game>
+
+        <dialog id="splash-screen">
+            <div>
+                <h2 style="margin: 3ex auto; text-align: center;">欢迎来到 Retroban 推箱子！</h2>
+                <p style="margin: 3ex auto; text-align: center;"><button>点击开始</button></p>
+            </div>
+        </dialog>
+
+        <dialog id="collection-selector">
+            <div>
+                <h2>选择关卡集</h2>
+                <p><input type="text" list="collection-list" id="collection-input" placeholder="输入关卡集名称">
+                </p>
+                <p>
+                    <button data-id="cancel">取消</button>
+                    <button data-id="ok">确定</button>
+                </p>
+            </div>
+            <datalist id="collection-list"></datalist>
+        </dialog>
+
+        <dialog id="help-dialog">
+            <div>
+                <h2>玩法说明</h2>
+                <p>每个目标位置都放上一个箱子，即可过关。箱子只有在你推动时才会移动。你不能拉箱子，也不能一次推两个箱子。</p>
+                <p>按方向键，或轻点想前往方向上的格子来移动。要推箱子，先站在箱子后面，再朝箱子走。箱子前方的格子必须是空的。</p>
+                <p><strong>R</strong>：重新开始本关。</p>
+                <p><strong>U</strong> 或 <strong>Z</strong>：撤销上一步。</p>
+                <p><strong>N</strong> 或 <strong>.</strong>：下一关。</p>
+                <p><strong>P</strong> 或 <strong>,</strong>：上一关。</p>
+                <p>按 <strong>C</strong> 或点击页面顶部的关卡集名称：选择关卡集。</p>
+                <p><strong>A</strong>：开启或关闭人物动画。</p>
+                <p><strong>S</strong>：显示解法。</p>
+                <p><strong>H</strong> 或 <strong>?</strong>：显示此帮助窗口。</p>
+                <p>Copyright &copy; 2025 Oliver Lau &lt;oliverⓐersatzworld.net&gt;</p>
+                <p><button>确定</button></p>
+            </div>
+        </dialog>
+
+        <dialog id="level-complete-dialog">
+            <div>
+                <h2>本关完成</h2>
+                <p></p>
+                <p style="margin-top: 4ex;">
+                    <button></button>
+                    <button data-id="try-again">再试一次</button>
+                </p>
+            </div>
+        </dialog>
+
+        <dialog id="settings-dialog">
+            <div>
+                <h2>设置</h2>
+                <p>
+                    <input type="checkbox" name="animated-player" id="animated-player"></input>
+                    <label for="animated-player">人物动画</label>
+                </p>
+                <p>
+                    <input type="checkbox" name="sound-enabled" id="sound-enabled"></input>
+                    <label for="sound-enabled">音效</label>
+                </p>
+                <p>
+                    <button data-id="cancel">取消</button>
+                    <button data-id="apply">应用</button>
+                </p>
+                <h2>操作</h2>
+                <p><button data-id="show-solution">显示解法</button></p>
+                <p><button data-id="choose-collection">选择关卡集</button></p>
+            </div>
+        </dialog>
+
+        <dialog id="show-solution-dialog">
+            <div>
+                <p>确定要查看解法吗？</p>
+                <p>
+                    <button data-id="no">否</button>
+                    <button data-id="yes">是</button>
+                </p>
+            </div>
+        </dialog>
+    </main>
+    <script src="../../../study/games-zh/retroban/game-zh.js" defer></script>
+</body>
+
+</html>

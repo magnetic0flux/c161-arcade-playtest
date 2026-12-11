@@ -1,0 +1,182 @@
+[
+  {
+    "study": "primary",
+    "trial": "VP005",
+    "version": "B",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP006",
+    "version": "A",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP008",
+    "version": "B",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP009",
+    "version": "A",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP016",
+    "version": "B",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP025",
+    "version": "A",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP027",
+    "version": "B",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP030",
+    "version": "A",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP032",
+    "version": "B",
+    "frames": []
+  },
+  {
+    "study": "primary",
+    "trial": "VP035",
+    "version": "A",
+    "frames": []
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV01",
+    "version": "A",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 323,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV02",
+    "version": "B",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 253,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV03",
+    "version": "B",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 323,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV04",
+    "version": "A",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 273,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV05",
+    "version": "A",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 348,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV06",
+    "version": "A",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 223,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV07",
+    "version": "B",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 243,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV08",
+    "version": "B",
+    "frames": [
+      {
+        "frame": "frame-002.png",
+        "y": 253,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV09",
+    "version": "A",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 333,
+        "before_gameplay": true
+      }
+    ]
+  },
+  {
+    "study": "diagnostic",
+    "trial": "ADV10",
+    "version": "B",
+    "frames": [
+      {
+        "frame": "frame-001.png",
+        "y": 323,
+        "before_gameplay": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "trial_id": "VP037",
+  "game": "retroban",
+  "version": "B",
+  "trial_number": 4,
+  "engagement": 7,
+  "functionality": 9,
+  "willingness_to_continue": 8,
+  "total": 24,
+  "software": "OpenAI Codex (ChatGPT)",
+  "model": "gpt-6.2-sol",
+  "thread_id": "01a25b99-e5e9-71e1-a48f-c0aac33b56ba",
+  "play_operations": 8,
+  "delivered_inputs": 11,
+  "distinct_screens": 5,
+  "seconds": 20.415,
+  "reason_for_stopping": "operation_goal",
+  "remaining_moves": "unknown",
+  "last_readable_moves": -1,
+  "visible_terminal": false,
+  "experience": "The arrow keys moved the player as expected, and the bright green goals made me want to figure out how to get both boxes there.",
+  "displayed_score": "unknown"
+}

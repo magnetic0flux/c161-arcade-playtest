@@ -1,0 +1,9 @@
+participant_id,game,version,assigned_sequence,assigned_order,actual_order,engagement,functionality,willingness_to_continue
+P05,retroban,A,1,1,,,,
+P05,retroban,B,2,2,,,,
+P05,gem-match,A,3,1,,,,
+P05,gem-match,B,4,2,,,,
+P05,water-sort,B,5,1,,,,
+P05,water-sort,A,6,2,,,,
+P05,2048,B,7,1,,,,
+P05,2048,A,8,2,,,,
